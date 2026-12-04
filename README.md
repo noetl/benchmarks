@@ -4,6 +4,8 @@ Long-term record of benchmark and performance results for every [NoETL](https://
 
 This repository stores results. It does not run builds or benches. The only GitHub Actions workflow here checks that new CSV rows match the schema.
 
+The [GitHub wiki](https://github.com/noetl/benchmarks/wiki) is the narrative index: layout, metric names, how to append a row, and the 2026-12-01 CI baseline.
+
 ## Append-only
 
 Results are append-only. Do not edit a row, do not delete a row, and do not rewrite history because a later run looks cleaner. A correction is a new row whose `notes` start with `correction:`. The same rule applies to the CI timing CSVs in [`ci/`](ci/README.md). Details and examples are in [CONTRIBUTING.md](CONTRIBUTING.md).
