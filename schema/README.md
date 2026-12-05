@@ -30,7 +30,7 @@ JSON fields `machine.name`, `machine.arch`, `machine.cpu`, `machine.cores`, and 
 | `command` | yes | The command that produced the number. |
 | `metric` | yes | A name from `metrics.csv`. |
 | `value` | yes | The number the tool reported. Non-negative. No thousands separators. |
-| `unit` | yes | The unit from `metrics.csv` for that metric: `s`, `ms`, `bytes`, `eps`, or `qps`. |
+| `unit` | yes | The unit from `metrics.csv` for that metric. The original set is `s`, `ms`, `bytes`, `eps`, and `qps`. Later rows also use `us`, `ns`, `Kelem/s`, `Melem/s`, `MiB/s`, `count`, and `B/element` when that is the unit the tool printed. |
 | `run_url` | when the number came from CI | `https://github.com/noetl/.../actions/runs/...`. Empty for a run on your own machine. |
 | `notes` | when the row needs context | Workload, statistic, concurrency, image or binary name, or a correction. |
 

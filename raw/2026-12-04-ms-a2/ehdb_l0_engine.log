@@ -1,0 +1,205 @@
+   Compiling getrandom v0.4.3
+   Compiling ppv-lite86 v0.2.21
+   Compiling tempfile v3.27.0
+   Compiling rand_chacha v0.3.1
+   Compiling rand v0.8.6
+   Compiling twox-hash v1.6.3
+   Compiling ehdb-l0 v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-l0)
+    Finished `bench` profile [optimized] target(s) in 6.40s
+     Running benches/l0_engine.rs (target/release/deps/l0_engine-a3fd24782927c052)
+Gnuplot not found, using plotters backend
+Benchmarking l0_append/append_record/payload_64B
+Benchmarking l0_append/append_record/payload_64B: Warming up for 3.0000 s
+Benchmarking l0_append/append_record/payload_64B: Collecting 100 samples in estimated 5.6692 s (15k iterations)
+Benchmarking l0_append/append_record/payload_64B: Analyzing
+l0_append/append_record/payload_64B
+                        time:   [367.56 µs 370.48 µs 373.73 µs]
+                        thrpt:  [2.6757 Kelem/s 2.6992 Kelem/s 2.7206 Kelem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking l0_append/append_record/payload_640B
+Benchmarking l0_append/append_record/payload_640B: Warming up for 3.0000 s
+Benchmarking l0_append/append_record/payload_640B: Collecting 100 samples in estimated 5.8193 s (15k iterations)
+Benchmarking l0_append/append_record/payload_640B: Analyzing
+l0_append/append_record/payload_640B
+                        time:   [379.80 µs 382.54 µs 385.40 µs]
+                        thrpt:  [2.5947 Kelem/s 2.6141 Kelem/s 2.6330 Kelem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+Benchmarking l0_group_commit/append_batch_then_one_sync/8
+Benchmarking l0_group_commit/append_batch_then_one_sync/8: Warming up for 3.0000 s
+Benchmarking l0_group_commit/append_batch_then_one_sync/8: Collecting 100 samples in estimated 6.2208 s (15k iterations)
+Benchmarking l0_group_commit/append_batch_then_one_sync/8: Analyzing
+l0_group_commit/append_batch_then_one_sync/8
+                        time:   [399.45 µs 403.07 µs 406.90 µs]
+                        thrpt:  [19.661 Kelem/s 19.848 Kelem/s 20.028 Kelem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking l0_group_commit/append_batch_then_one_sync/80
+Benchmarking l0_group_commit/append_batch_then_one_sync/80: Warming up for 3.0000 s
+Benchmarking l0_group_commit/append_batch_then_one_sync/80: Collecting 100 samples in estimated 6.5365 s (10k iterations)
+Benchmarking l0_group_commit/append_batch_then_one_sync/80: Analyzing
+l0_group_commit/append_batch_then_one_sync/80
+                        time:   [615.90 µs 629.39 µs 652.99 µs]
+                        thrpt:  [122.51 Kelem/s 127.11 Kelem/s 129.89 Kelem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  4 (4.00%) low severe
+  3 (3.00%) low mild
+  1 (1.00%) high severe
+
+Benchmarking l0_read_index_vs_length/read_index_after/10
+Benchmarking l0_read_index_vs_length/read_index_after/10: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_length/read_index_after/10: Collecting 100 samples in estimated 5.0009 s (14M iterations)
+Benchmarking l0_read_index_vs_length/read_index_after/10: Analyzing
+l0_read_index_vs_length/read_index_after/10
+                        time:   [359.12 ns 359.77 ns 360.29 ns]
+                        thrpt:  [27.756 Melem/s 27.796 Melem/s 27.846 Melem/s]
+Benchmarking l0_read_index_vs_length/read_index_after/100
+Benchmarking l0_read_index_vs_length/read_index_after/100: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_length/read_index_after/100: Collecting 100 samples in estimated 5.0002 s (858k iterations)
+Benchmarking l0_read_index_vs_length/read_index_after/100: Analyzing
+l0_read_index_vs_length/read_index_after/100
+                        time:   [5.8230 µs 5.8249 µs 5.8272 µs]
+                        thrpt:  [17.161 Melem/s 17.168 Melem/s 17.173 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+Benchmarking l0_read_index_vs_length/read_index_after/900
+Benchmarking l0_read_index_vs_length/read_index_after/900: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_length/read_index_after/900: Collecting 100 samples in estimated 5.0124 s (96k iterations)
+Benchmarking l0_read_index_vs_length/read_index_after/900: Analyzing
+l0_read_index_vs_length/read_index_after/900
+                        time:   [52.780 µs 52.788 µs 52.798 µs]
+                        thrpt:  [17.046 Melem/s 17.049 Melem/s 17.052 Melem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+Benchmarking l0_read_index_vs_length/read_index_after/1100
+Benchmarking l0_read_index_vs_length/read_index_after/1100: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_length/read_index_after/1100: Collecting 100 samples in estimated 6.5152 s (10k iterations)
+Benchmarking l0_read_index_vs_length/read_index_after/1100: Analyzing
+l0_read_index_vs_length/read_index_after/1100
+                        time:   [645.32 µs 645.44 µs 645.57 µs]
+                        thrpt:  [1.7039 Melem/s 1.7043 Melem/s 1.7046 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking l0_read_index_vs_length/read_index_after/4400
+Benchmarking l0_read_index_vs_length/read_index_after/4400: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_length/read_index_after/4400: Collecting 100 samples in estimated 5.2355 s (2000 iterations)
+Benchmarking l0_read_index_vs_length/read_index_after/4400: Analyzing
+l0_read_index_vs_length/read_index_after/4400
+                        time:   [2.5972 ms 2.5977 ms 2.5983 ms]
+                        thrpt:  [1.6934 Melem/s 1.6938 Melem/s 1.6942 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+
+Benchmarking l0_read_index_vs_parts/unmerged/1100
+Benchmarking l0_read_index_vs_parts/unmerged/1100: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_parts/unmerged/1100: Collecting 100 samples in estimated 6.9667 s (10k iterations)
+Benchmarking l0_read_index_vs_parts/unmerged/1100: Analyzing
+l0_read_index_vs_parts/unmerged/1100
+                        time:   [689.50 µs 689.61 µs 689.74 µs]
+                        thrpt:  [1.5948 Melem/s 1.5951 Melem/s 1.5954 Melem/s]
+Found 11 outliers among 100 measurements (11.00%)
+  1 (1.00%) low mild
+  6 (6.00%) high mild
+  4 (4.00%) high severe
+Benchmarking l0_read_index_vs_parts/merged/1100
+Benchmarking l0_read_index_vs_parts/merged/1100: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_parts/merged/1100: Collecting 100 samples in estimated 6.9721 s (10k iterations)
+Benchmarking l0_read_index_vs_parts/merged/1100: Analyzing
+l0_read_index_vs_parts/merged/1100
+                        time:   [689.48 µs 689.62 µs 689.76 µs]
+                        thrpt:  [1.5947 Melem/s 1.5951 Melem/s 1.5954 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+Benchmarking l0_read_index_vs_parts/unmerged/4400
+Benchmarking l0_read_index_vs_parts/unmerged/4400: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_parts/unmerged/4400: Collecting 100 samples in estimated 5.0247 s (1800 iterations)
+Benchmarking l0_read_index_vs_parts/unmerged/4400: Analyzing
+l0_read_index_vs_parts/unmerged/4400
+                        time:   [2.7737 ms 2.7747 ms 2.7755 ms]
+                        thrpt:  [1.5853 Melem/s 1.5858 Melem/s 1.5864 Melem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) low severe
+Benchmarking l0_read_index_vs_parts/merged/4400
+Benchmarking l0_read_index_vs_parts/merged/4400: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_parts/merged/4400: Collecting 100 samples in estimated 5.0330 s (1800 iterations)
+Benchmarking l0_read_index_vs_parts/merged/4400: Analyzing
+l0_read_index_vs_parts/merged/4400
+                        time:   [2.7739 ms 2.7746 ms 2.7754 ms]
+                        thrpt:  [1.5854 Melem/s 1.5858 Melem/s 1.5862 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  2 (2.00%) low severe
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+Benchmarking l0_read_index_vs_parts/unmerged/8800
+Benchmarking l0_read_index_vs_parts/unmerged/8800: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_parts/unmerged/8800: Collecting 100 samples in estimated 5.0419 s (900 iterations)
+Benchmarking l0_read_index_vs_parts/unmerged/8800: Analyzing
+l0_read_index_vs_parts/unmerged/8800
+                        time:   [5.5425 ms 5.5438 ms 5.5451 ms]
+                        thrpt:  [1.5870 Melem/s 1.5874 Melem/s 1.5877 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) low mild
+  3 (3.00%) high mild
+Benchmarking l0_read_index_vs_parts/merged/8800
+Benchmarking l0_read_index_vs_parts/merged/8800: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_parts/merged/8800: Collecting 100 samples in estimated 5.0161 s (900 iterations)
+Benchmarking l0_read_index_vs_parts/merged/8800: Analyzing
+l0_read_index_vs_parts/merged/8800
+                        time:   [5.5460 ms 5.5522 ms 5.5606 ms]
+                        thrpt:  [1.5826 Melem/s 1.5850 Melem/s 1.5867 Melem/s]
+Found 12 outliers among 100 measurements (12.00%)
+  1 (1.00%) low severe
+  3 (3.00%) low mild
+  2 (2.00%) high mild
+  6 (6.00%) high severe
+Benchmarking l0_read_index_vs_parts/unmerged/17600
+Benchmarking l0_read_index_vs_parts/unmerged/17600: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_parts/unmerged/17600: Collecting 100 samples in estimated 5.6095 s (500 iterations)
+Benchmarking l0_read_index_vs_parts/unmerged/17600: Analyzing
+l0_read_index_vs_parts/unmerged/17600
+                        time:   [11.125 ms 11.151 ms 11.185 ms]
+                        thrpt:  [1.5736 Melem/s 1.5783 Melem/s 1.5821 Melem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  3 (3.00%) high mild
+  7 (7.00%) high severe
+Benchmarking l0_read_index_vs_parts/merged/17600
+Benchmarking l0_read_index_vs_parts/merged/17600: Warming up for 3.0000 s
+Benchmarking l0_read_index_vs_parts/merged/17600: Collecting 100 samples in estimated 5.6099 s (500 iterations)
+Benchmarking l0_read_index_vs_parts/merged/17600: Analyzing
+l0_read_index_vs_parts/merged/17600
+                        time:   [11.135 ms 11.139 ms 11.143 ms]
+                        thrpt:  [1.5795 Melem/s 1.5801 Melem/s 1.5805 Melem/s]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking l0_partition_scan/read_partition_after/100
+Benchmarking l0_partition_scan/read_partition_after/100: Warming up for 3.0000 s
+Benchmarking l0_partition_scan/read_partition_after/100: Collecting 100 samples in estimated 5.0183 s (884k iterations)
+Benchmarking l0_partition_scan/read_partition_after/100: Analyzing
+l0_partition_scan/read_partition_after/100
+                        time:   [5.6534 µs 5.6561 µs 5.6598 µs]
+                        thrpt:  [17.669 Melem/s 17.680 Melem/s 17.688 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking l0_partition_scan/read_partition_after/1000
+Benchmarking l0_partition_scan/read_partition_after/1000: Warming up for 3.0000 s
+Benchmarking l0_partition_scan/read_partition_after/1000: Collecting 100 samples in estimated 5.2013 s (91k iterations)
+Benchmarking l0_partition_scan/read_partition_after/1000: Analyzing
+l0_partition_scan/read_partition_after/1000
+                        time:   [56.589 µs 56.600 µs 56.612 µs]
+                        thrpt:  [17.664 Melem/s 17.668 Melem/s 17.671 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+

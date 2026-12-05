@@ -1,0 +1,153 @@
+   Compiling tokio v1.52.3
+   Compiling half v2.7.1
+   Compiling tinytemplate v1.2.1
+   Compiling ehdb-core v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-core)
+   Compiling rand v0.8.6
+   Compiling ciborium-ll v0.2.2
+   Compiling ciborium v0.2.2
+   Compiling twox-hash v1.6.3
+   Compiling criterion v0.5.1
+   Compiling ehdb-l0 v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-l0)
+   Compiling ehdb-feed v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-feed)
+    Finished `bench` profile [optimized] target(s) in 6.57s
+     Running benches/drain.rs (target/release/deps/drain-563f7afd1cdae676)
+Gnuplot not found, using plotters backend
+Benchmarking feed_poll_batch/1
+Benchmarking feed_poll_batch/1: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 7.4s, or reduce sample count to 60.
+Benchmarking feed_poll_batch/1: Collecting 100 samples in estimated 7.4265 s (100 iterations)
+Benchmarking feed_poll_batch/1: Analyzing
+feed_poll_batch/1       time:   [73.532 ms 73.569 ms 73.606 ms]
+                        thrpt:  [54.343 Kelem/s 54.371 Kelem/s 54.398 Kelem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking feed_poll_batch/16
+Benchmarking feed_poll_batch/16: Warming up for 3.0000 s
+Benchmarking feed_poll_batch/16: Collecting 100 samples in estimated 5.6040 s (900 iterations)
+Benchmarking feed_poll_batch/16: Analyzing
+feed_poll_batch/16      time:   [6.2141 ms 6.2158 ms 6.2176 ms]
+                        thrpt:  [643.33 Kelem/s 643.52 Kelem/s 643.70 Kelem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking feed_poll_batch/256
+Benchmarking feed_poll_batch/256: Warming up for 3.0000 s
+Benchmarking feed_poll_batch/256: Collecting 100 samples in estimated 5.0304 s (1700 iterations)
+Benchmarking feed_poll_batch/256: Analyzing
+feed_poll_batch/256     time:   [2.9613 ms 2.9620 ms 2.9627 ms]
+                        thrpt:  [1.3501 Melem/s 1.3504 Melem/s 1.3508 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+Benchmarking feed_poll_batch/1024
+Benchmarking feed_poll_batch/1024: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 9.5s, enable flat sampling, or reduce sample count to 50.
+Benchmarking feed_poll_batch/1024: Collecting 100 samples in estimated 9.5371 s (5050 iterations)
+Benchmarking feed_poll_batch/1024: Analyzing
+feed_poll_batch/1024    time:   [1.8896 ms 1.8903 ms 1.8911 ms]
+                        thrpt:  [2.1152 Melem/s 2.1161 Melem/s 2.1168 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking feed_poll_batch/4000
+Benchmarking feed_poll_batch/4000: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 9.5s, enable flat sampling, or reduce sample count to 50.
+Benchmarking feed_poll_batch/4000: Collecting 100 samples in estimated 9.5349 s (5050 iterations)
+Benchmarking feed_poll_batch/4000: Analyzing
+feed_poll_batch/4000    time:   [1.8894 ms 1.8897 ms 1.8899 ms]
+                        thrpt:  [2.1165 Melem/s 2.1168 Melem/s 2.1171 Melem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+
+Benchmarking feed_poll_per_poll_cost/200
+Benchmarking feed_poll_per_poll_cost/200: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 8.7s, enable flat sampling, or reduce sample count to 50.
+Benchmarking feed_poll_per_poll_cost/200: Collecting 100 samples in estimated 8.7078 s (5050 iterations)
+Benchmarking feed_poll_per_poll_cost/200: Analyzing
+feed_poll_per_poll_cost/200
+                        time:   [1.7246 ms 1.7256 ms 1.7264 ms]
+                        thrpt:  [115.85 Kelem/s 115.90 Kelem/s 115.97 Kelem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  2 (2.00%) low severe
+  4 (4.00%) low mild
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking feed_poll_per_poll_cost/2000
+Benchmarking feed_poll_per_poll_cost/2000: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.1s, or reduce sample count to 90.
+Benchmarking feed_poll_per_poll_cost/2000: Collecting 100 samples in estimated 5.1320 s (100 iterations)
+Benchmarking feed_poll_per_poll_cost/2000: Analyzing
+feed_poll_per_poll_cost/2000
+                        time:   [51.223 ms 51.244 ms 51.266 ms]
+                        thrpt:  [39.012 Kelem/s 39.029 Kelem/s 39.045 Kelem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking feed_poll_vs_backlog/100
+Benchmarking feed_poll_vs_backlog/100: Warming up for 3.0000 s
+Benchmarking feed_poll_vs_backlog/100: Collecting 100 samples in estimated 5.0419 s (571k iterations)
+Benchmarking feed_poll_vs_backlog/100: Analyzing
+feed_poll_vs_backlog/100
+                        time:   [8.8005 µs 8.8116 µs 8.8259 µs]
+                        thrpt:  [11.330 Melem/s 11.349 Melem/s 11.363 Melem/s]
+Found 13 outliers among 100 measurements (13.00%)
+  5 (5.00%) low mild
+  1 (1.00%) high mild
+  7 (7.00%) high severe
+Benchmarking feed_poll_vs_backlog/1000
+Benchmarking feed_poll_vs_backlog/1000: Warming up for 3.0000 s
+Benchmarking feed_poll_vs_backlog/1000: Collecting 100 samples in estimated 5.1692 s (61k iterations)
+Benchmarking feed_poll_vs_backlog/1000: Analyzing
+feed_poll_vs_backlog/1000
+                        time:   [85.425 µs 85.453 µs 85.485 µs]
+                        thrpt:  [11.698 Melem/s 11.702 Melem/s 11.706 Melem/s]
+Found 14 outliers among 100 measurements (14.00%)
+  6 (6.00%) low mild
+  8 (8.00%) high mild
+Benchmarking feed_poll_vs_backlog/10000
+Benchmarking feed_poll_vs_backlog/10000: Warming up for 3.0000 s
+Benchmarking feed_poll_vs_backlog/10000: Collecting 100 samples in estimated 5.1717 s (900 iterations)
+Benchmarking feed_poll_vs_backlog/10000: Analyzing
+feed_poll_vs_backlog/10000
+                        time:   [5.7530 ms 5.7546 ms 5.7564 ms]
+                        thrpt:  [1.7372 Melem/s 1.7377 Melem/s 1.7382 Melem/s]
+Found 11 outliers among 100 measurements (11.00%)
+  1 (1.00%) low mild
+  10 (10.00%) high severe
+
+Benchmarking group_drain/poll_assign_then_ack
+Benchmarking group_drain/poll_assign_then_ack: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 7.4s, enable flat sampling, or reduce sample count to 50.
+Benchmarking group_drain/poll_assign_then_ack: Collecting 100 samples in estimated 7.4484 s (5050 iterations)
+Benchmarking group_drain/poll_assign_then_ack: Analyzing
+group_drain/poll_assign_then_ack
+                        time:   [1.4685 ms 1.4704 ms 1.4725 ms]
+                        thrpt:  [1.3583 Melem/s 1.3602 Melem/s 1.3620 Melem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking group_drain/poll_assign_only
+Benchmarking group_drain/poll_assign_only: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 7.6s, enable flat sampling, or reduce sample count to 50.
+Benchmarking group_drain/poll_assign_only: Collecting 100 samples in estimated 7.5770 s (5050 iterations)
+Benchmarking group_drain/poll_assign_only: Analyzing
+group_drain/poll_assign_only
+                        time:   [1.5026 ms 1.5043 ms 1.5060 ms]
+                        thrpt:  [1.3280 Melem/s 1.3295 Melem/s 1.3311 Melem/s]
+
+Benchmarking subject_group_drain/drain_all_subjects
+Benchmarking subject_group_drain/drain_all_subjects: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 9.3s, enable flat sampling, or reduce sample count to 50.
+Benchmarking subject_group_drain/drain_all_subjects: Collecting 100 samples in estimated 9.3462 s (5050 iterations)
+Benchmarking subject_group_drain/drain_all_subjects: Analyzing
+subject_group_drain/drain_all_subjects
+                        time:   [1.8441 ms 1.8463 ms 1.8485 ms]
+                        thrpt:  [1.0819 Melem/s 1.0833 Melem/s 1.0845 Melem/s]
+

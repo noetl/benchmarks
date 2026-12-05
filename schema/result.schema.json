@@ -111,7 +111,7 @@
     "unit": {
       "type": "string",
       "description": "Must match the unit for this metric in schema/metrics.csv.",
-      "enum": ["s", "ms", "bytes", "eps", "qps"]
+      "enum": ["s", "ms", "us", "ns", "bytes", "eps", "qps", "Kelem/s", "Melem/s", "MiB/s", "count", "B/element"]
     },
     "run_url": {
       "type": "string",

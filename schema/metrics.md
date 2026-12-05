@@ -120,3 +120,29 @@ Any `concurrent_query_*` row must include `concurrency=<n>` in `notes`, where `<
 `storage_bytes_per_million` notes must say `events` or `elements` so the denominator is explicit.
 
 Which of these already have a bench in the component repositories, and which are still gaps, is recorded in [`docs/bench-survey.md`](../docs/bench-survey.md). That survey does not contain result rows.
+
+## Added for the 2026-12-04 MS-A2 runs
+
+These names were added because the criterion and ehgraph harness output does not match an existing name. The value is copied from the tool. A KiB peak RSS is stored as `rss_peak_bytes` with `source_kib` in the notes (`bytes = source_kib * 1024`). User CPU from `/usr/bin/time -v` is `cpu_user_s`, not `cpu_time_s`, because the tool did not report system time.
+
+| metric | unit | summary |
+| --- | --- | --- |
+| bench_wall_s | s | Wall-clock seconds of a bench command from /usr/bin/time -v including cargo overhead. |
+| cpu_user_s | s | User CPU seconds from /usr/bin/time -v. System time is not included. |
+| criterion_time_mean_s | s | Criterion mean time. Value copied in seconds. |
+| criterion_time_mean_ms | ms | Criterion mean time. Value copied in milliseconds. |
+| criterion_time_mean_us | us | Criterion mean time. Value copied in microseconds. |
+| criterion_time_mean_ns | ns | Criterion mean time. Value copied in nanoseconds. |
+| criterion_thrpt_kelem | Kelem/s | Criterion throughput. Value copied in thousands of elements per second. |
+| criterion_thrpt_melem | Melem/s | Criterion throughput. Value copied in millions of elements per second. |
+| criterion_thrpt_mib | MiB/s | Criterion throughput. Value copied in MiB per second. |
+| bench_element_count | count | Element count the ehgraph harness reported for the run. |
+| insert_throughput_p50_eps | eps | Load or insert throughput. 50th percentile. Elements per second. |
+| insert_throughput_p95_eps | eps | Load or insert throughput. 95th percentile. Elements per second. |
+| write_latency_p50_ms | ms | Small write latency. 50th percentile. |
+| write_latency_p95_ms | ms | Small write latency. 95th percentile. |
+| session_open_p50_ms | ms | Session open latency. 50th percentile. |
+| session_open_p95_ms | ms | Session open latency. 95th percentile. |
+| replay_latency_p50_ms | ms | Replay or open latency. 50th percentile. Milliseconds as printed. |
+| replay_latency_p95_ms | ms | Replay or open latency. 95th percentile. Milliseconds as printed. |
+| resident_graph_b_per_element | B/element | Harness graph-memory figure in bytes per element. The ehgraph harness labels this an estimate. |

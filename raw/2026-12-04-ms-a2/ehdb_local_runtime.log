@@ -1,0 +1,42 @@
+   Compiling ehdb-reference v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-reference)
+    Finished `bench` profile [optimized] target(s) in 3.32s
+     Running benches/local_runtime.rs (target/release/deps/local_runtime-957e21e8afd71ffb)
+Gnuplot not found, using plotters backend
+Benchmarking local_reference_runtime/append_reopen_100
+Benchmarking local_reference_runtime/append_reopen_100: Warming up for 3.0000 s
+Benchmarking local_reference_runtime/append_reopen_100: Collecting 10 samples in estimated 8.8563 s (110 iterations)
+Benchmarking local_reference_runtime/append_reopen_100: Analyzing
+local_reference_runtime/append_reopen_100
+                        time:   [81.312 ms 92.757 ms 103.06 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+Benchmarking local_replication_executor/register_25
+Benchmarking local_replication_executor/register_25: Warming up for 3.0000 s
+Benchmarking local_replication_executor/register_25: Collecting 10 samples in estimated 7.7596 s (110 iterations)
+Benchmarking local_replication_executor/register_25: Analyzing
+local_replication_executor/register_25
+                        time:   [63.540 ms 69.493 ms 77.747 ms]
+Found 3 outliers among 10 measurements (30.00%)
+  1 (10.00%) low mild
+  2 (20.00%) high mild
+
+Benchmarking local_arrow_ipc_table/write_read_10
+Benchmarking local_arrow_ipc_table/write_read_10: Warming up for 3.0000 s
+Benchmarking local_arrow_ipc_table/write_read_10: Collecting 10 samples in estimated 6.1088 s (165 iterations)
+Benchmarking local_arrow_ipc_table/write_read_10: Analyzing
+local_arrow_ipc_table/write_read_10
+                        time:   [30.006 ms 33.519 ms 37.528 ms]
+Found 2 outliers among 10 measurements (20.00%)
+  1 (10.00%) low mild
+  1 (10.00%) high mild
+
+Benchmarking local_arrow_scan/filter_project_latest_100
+Benchmarking local_arrow_scan/filter_project_latest_100: Warming up for 3.0000 s
+Benchmarking local_arrow_scan/filter_project_latest_100: Collecting 10 samples in estimated 5.1745 s (1100 iterations)
+Benchmarking local_arrow_scan/filter_project_latest_100: Analyzing
+local_arrow_scan/filter_project_latest_100
+                        time:   [4.6616 ms 4.8765 ms 5.0988 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
