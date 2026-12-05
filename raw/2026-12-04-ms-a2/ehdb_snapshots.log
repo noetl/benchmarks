@@ -1,0 +1,35 @@
+   Compiling memchr v2.8.2
+   Compiling regex-syntax v0.8.11
+   Compiling num-traits v0.2.19
+   Compiling syn v2.0.118
+   Compiling sha2 v0.10.9
+   Compiling serde_json v1.0.150
+   Compiling plotters v0.3.7
+   Compiling regex-automata v0.4.14
+   Compiling serde_derive v1.0.228
+   Compiling zerocopy-derive v0.8.52
+   Compiling regex v1.12.4
+   Compiling zerocopy v0.8.52
+   Compiling serde v1.0.228
+   Compiling arrow-schema v53.4.1
+   Compiling tinytemplate v1.2.1
+   Compiling ehdb-core v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-core)
+   Compiling ehdb-storage v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-storage)
+   Compiling ehdb-catalog v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-catalog)
+   Compiling half v2.7.1
+   Compiling ciborium-ll v0.2.2
+   Compiling ciborium v0.2.2
+   Compiling criterion v0.5.1
+    Finished `bench` profile [optimized] target(s) in 5.27s
+     Running benches/snapshots.rs (target/release/deps/snapshots-7028ed197c4d596d)
+Gnuplot not found, using plotters backend
+Benchmarking catalog_commit_snapshots_1000
+Benchmarking catalog_commit_snapshots_1000: Warming up for 3.0000 s
+Benchmarking catalog_commit_snapshots_1000: Collecting 100 samples in estimated 9.8513 s (10k iterations)
+Benchmarking catalog_commit_snapshots_1000: Analyzing
+catalog_commit_snapshots_1000
+                        time:   [967.20 µs 968.59 µs 970.13 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+

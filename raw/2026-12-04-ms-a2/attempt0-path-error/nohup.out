@@ -1,0 +1,30 @@
+2026-12-04T18:37:20Z START runner pid=4182729
+2026-12-04T18:37:20Z port guard clean
+2026-12-04T18:37:20Z BEGIN ehdb_compile :: cargo bench --workspace --no-run
+2026-12-04T18:37:20Z END ehdb_compile rc=127
+2026-12-04T18:37:20Z BEGIN ehdb_snapshots :: cargo bench -p ehdb-catalog --bench snapshots
+2026-12-04T18:37:20Z END ehdb_snapshots rc=127
+2026-12-04T18:37:20Z BEGIN ehdb_drain :: cargo bench -p ehdb-feed --bench drain
+2026-12-04T18:37:20Z END ehdb_drain rc=127
+2026-12-04T18:37:20Z BEGIN ehdb_l0_engine :: cargo bench -p ehdb-l0 --bench l0_engine
+2026-12-04T18:37:20Z END ehdb_l0_engine rc=127
+2026-12-04T18:37:20Z BEGIN ehdb_vector_query :: cargo bench -p ehdb-l0 --bench vector_query
+2026-12-04T18:37:20Z END ehdb_vector_query rc=127
+2026-12-04T18:37:20Z BEGIN ehdb_engine_micro :: cargo bench -p ehdb-reference --bench engine_micro
+2026-12-04T18:37:20Z END ehdb_engine_micro rc=127
+2026-12-04T18:37:20Z BEGIN ehdb_local_runtime :: cargo bench -p ehdb-reference --bench local_runtime
+2026-12-04T18:37:20Z END ehdb_local_runtime rc=127
+2026-12-04T18:37:20Z BEGIN ehdb_local_scan_service :: cargo bench -p ehdb-service --bench local_scan_service
+2026-12-04T18:37:20Z END ehdb_local_scan_service rc=127
+2026-12-04T18:37:20Z BEGIN ehdb_local_store :: cargo bench -p ehdb-storage --bench local_store
+2026-12-04T18:37:20Z END ehdb_local_store rc=127
+2026-12-04T18:37:20Z BEGIN ehdb_reference_models :: cargo bench -p ehdb-transaction --bench reference_models
+2026-12-04T18:37:20Z END ehdb_reference_models rc=127
+2026-12-04T18:37:20Z no criterion dir
+2026-12-04T18:37:20Z BEGIN ehgraph_compile :: cargo bench -p ehgraph --bench perf --no-run
+2026-12-04T18:37:20Z END ehgraph_compile rc=127
+2026-12-04T18:37:20Z BEGIN ehgraph_perf_50k :: cargo bench -p ehgraph --bench perf -- --elements 50000 --check --json [home]/bench-scratch/2026-12-04/logs/ehgraph_perf_50k.json
+2026-12-04T18:37:20Z END ehgraph_perf_50k rc=127
+2026-12-04T18:37:20Z BEGIN ehgraph_perf_1m :: cargo bench -p ehgraph --bench perf -- --elements 1000000 --check --json [home]/bench-scratch/2026-12-04/logs/ehgraph_perf_1m.json
+2026-12-04T18:37:20Z END ehgraph_perf_1m rc=127
+2026-12-04T18:37:20Z DONE

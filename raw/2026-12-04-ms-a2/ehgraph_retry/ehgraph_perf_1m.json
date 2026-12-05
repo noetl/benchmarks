@@ -1,0 +1,101 @@
+{
+  "elements": 999999,
+  "results": [
+    {
+      "case": "load throughput",
+      "p50": 143432.61683163198,
+      "p95": 143432.61683163198,
+      "regressed": false,
+      "target": 20000.0,
+      "unit": "elements/s"
+    },
+    {
+      "case": "graph.node (point read)",
+      "p50": 0.002605,
+      "p95": 0.003397,
+      "regressed": false,
+      "target": 5.0,
+      "unit": "ms"
+    },
+    {
+      "case": "graph.neighbors",
+      "p50": 0.003657,
+      "p95": 0.014858000000000001,
+      "regressed": false,
+      "target": 10.0,
+      "unit": "ms"
+    },
+    {
+      "case": "graph.subgraph (k=2)",
+      "p50": 0.022052000000000002,
+      "p95": 0.025428000000000003,
+      "regressed": false,
+      "target": 50.0,
+      "unit": "ms"
+    },
+    {
+      "case": "graph.upsert (10 nodes, warm)",
+      "p50": 1.1949249999999998,
+      "p95": 1.458397,
+      "regressed": false,
+      "target": 20.0,
+      "unit": "ms"
+    },
+    {
+      "case": "graph.node right after a write",
+      "p50": 0.011822,
+      "p95": 0.013535,
+      "regressed": false,
+      "target": 5.0,
+      "unit": "ms"
+    },
+    {
+      "case": "graph.neighbors right after a write",
+      "p50": 1658.625816,
+      "p95": 1792.4430679999998,
+      "regressed": false,
+      "target": 2000.0,
+      "unit": "ms"
+    },
+    {
+      "case": "graph.node via call_async (embedded)",
+      "p50": 0.01047,
+      "p95": 0.019787,
+      "regressed": false,
+      "target": 5.0,
+      "unit": "ms"
+    },
+    {
+      "case": "graph.session.open (full)",
+      "p50": 2004.813884,
+      "p95": 2543.344878,
+      "regressed": false,
+      "target": 5000.0,
+      "unit": "ms"
+    },
+    {
+      "case": "graph.node in a session",
+      "p50": 0.002074,
+      "p95": 0.002635,
+      "regressed": false,
+      "target": 1.0,
+      "unit": "ms"
+    },
+    {
+      "case": "open (replay)",
+      "p50": 2045.078159,
+      "p95": 2045.078159,
+      "regressed": false,
+      "target": 30000.0,
+      "unit": "ms"
+    },
+    {
+      "case": "resident graph",
+      "p50": 1037.4852764852765,
+      "p95": 1037.4852764852765,
+      "regressed": false,
+      "target": 2000.0,
+      "unit": "B/element"
+    }
+  ]
+}

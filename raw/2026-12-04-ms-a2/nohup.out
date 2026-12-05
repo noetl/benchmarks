@@ -1,0 +1,29 @@
+2026-12-04T18:37:40Z START runner pid=4184891
+2026-12-04T18:37:40Z port guard clean
+2026-12-04T18:37:40Z BEGIN ehdb_compile :: cargo bench --workspace --no-run
+2026-12-04T18:38:04Z END ehdb_compile rc=0
+2026-12-04T18:38:04Z BEGIN ehdb_snapshots :: cargo bench -p ehdb-catalog --bench snapshots
+2026-12-04T18:38:24Z END ehdb_snapshots rc=0
+2026-12-04T18:38:24Z BEGIN ehdb_drain :: cargo bench -p ehdb-feed --bench drain
+2026-12-04T18:41:02Z END ehdb_drain rc=0
+2026-12-04T18:41:02Z BEGIN ehdb_l0_engine :: cargo bench -p ehdb-l0 --bench l0_engine
+2026-12-04T18:44:55Z END ehdb_l0_engine rc=0
+2026-12-04T18:44:55Z BEGIN ehdb_vector_query :: cargo bench -p ehdb-l0 --bench vector_query
+2026-12-04T18:47:16Z END ehdb_vector_query rc=0
+2026-12-04T18:47:16Z BEGIN ehdb_engine_micro :: cargo bench -p ehdb-reference --bench engine_micro
+2026-12-04T18:54:06Z END ehdb_engine_micro rc=0
+2026-12-04T18:54:06Z BEGIN ehdb_local_runtime :: cargo bench -p ehdb-reference --bench local_runtime
+2026-12-04T18:54:59Z END ehdb_local_runtime rc=0
+2026-12-04T18:54:59Z BEGIN ehdb_local_scan_service :: cargo bench -p ehdb-service --bench local_scan_service
+2026-12-04T18:55:18Z END ehdb_local_scan_service rc=0
+2026-12-04T18:55:18Z BEGIN ehdb_local_store :: cargo bench -p ehdb-storage --bench local_store
+2026-12-04T18:56:15Z END ehdb_local_store rc=0
+2026-12-04T18:56:15Z BEGIN ehdb_reference_models :: cargo bench -p ehdb-transaction --bench reference_models
+2026-12-04T18:57:13Z END ehdb_reference_models rc=0
+2026-12-04T18:57:14Z BEGIN ehgraph_compile :: cargo bench -p ehgraph --bench perf --no-run
+2026-12-04T18:57:14Z END ehgraph_compile rc=101
+2026-12-04T18:57:14Z BEGIN ehgraph_perf_50k :: cargo bench -p ehgraph --bench perf -- --elements 50000 --check --json [home]/bench-scratch/2026-12-04/logs/ehgraph_perf_50k.json
+2026-12-04T18:57:14Z END ehgraph_perf_50k rc=101
+2026-12-04T18:57:14Z BEGIN ehgraph_perf_1m :: cargo bench -p ehgraph --bench perf -- --elements 1000000 --check --json [home]/bench-scratch/2026-12-04/logs/ehgraph_perf_1m.json
+2026-12-04T18:57:14Z END ehgraph_perf_1m rc=101
+2026-12-04T18:57:14Z DONE

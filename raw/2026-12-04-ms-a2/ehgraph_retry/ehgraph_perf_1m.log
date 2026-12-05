@@ -1,0 +1,16 @@
+    Finished `bench` profile [optimized] target(s) in 0.03s
+     Running benches/perf.rs (target/release/deps/perf-7e83eca9855b1880)
+ehgraph perf, 999999 elements (333333 nodes, 666666 edges)
+case                                        p50          p95       target  unit
+load throughput                       143432.62    143432.62     20000.00  elements/s 999999 elements in 7.0 s; batch p95 41.6 ms
+graph.node (point read)                    0.00         0.00         5.00  ms 
+graph.neighbors                            0.00         0.01        10.00  ms 
+graph.subgraph (k=2)                       0.02         0.03        50.00  ms 
+graph.upsert (10 nodes, warm)              1.19         1.46        20.00  ms fsync per commit
+graph.node right after a write             0.01         0.01         5.00  ms 
+graph.neighbors right after a write      1658.63      1792.44      2000.00  ms rebuilds the head view; scales with the graph
+graph.node via call_async (embedded)         0.01         0.02         5.00  ms blocking-pool hop included
+graph.session.open (full)               2004.81      2543.34      5000.00  ms scales with the graph
+graph.node in a session                    0.00         0.00         1.00  ms 
+open (replay)                           2045.08      2045.08     30000.00  ms scales with the log
+resident graph                          1037.49      1037.49      2000.00  B/element 989 MiB estimated

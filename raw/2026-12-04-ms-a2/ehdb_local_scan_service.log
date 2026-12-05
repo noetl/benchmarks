@@ -1,0 +1,16 @@
+   Compiling ehdb-storage v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-storage)
+   Compiling ehdb-system v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-system)
+   Compiling ehdb-catalog v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-catalog)
+   Compiling ehdb-transaction v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-transaction)
+   Compiling ehdb-reference v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-reference)
+   Compiling ehdb-service v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-service)
+    Finished `bench` profile [optimized] target(s) in 11.87s
+     Running benches/local_scan_service.rs (target/release/deps/local_scan_service-a2d7111ea6caba3d)
+Gnuplot not found, using plotters backend
+Benchmarking local_arrow_scan_service/filter_project_latest_100
+Benchmarking local_arrow_scan_service/filter_project_latest_100: Warming up for 3.0000 s
+Benchmarking local_arrow_scan_service/filter_project_latest_100: Collecting 10 samples in estimated 5.1593 s (1705 iterations)
+Benchmarking local_arrow_scan_service/filter_project_latest_100: Analyzing
+local_arrow_scan_service/filter_project_latest_100
+                        time:   [2.1154 ms 2.1430 ms 2.1612 ms]
+
