@@ -1,0 +1,22 @@
+component,class,alias,repo,summary
+noetl,runtime,,https://github.com/noetl/noetl,"Historical monorepo and Python package (playbooks, packaging, and tests)."
+server,runtime,,https://github.com/noetl/server,"Control plane API (HTTP/gRPC), orchestration, scheduling, and dispatch."
+worker,runtime,,https://github.com/noetl/worker,"Worker runtime, pool management, task execution, retry, and claim."
+gateway,runtime,,https://github.com/noetl/gateway,NoETL gateway.
+gui,runtime,,https://github.com/noetl/gui,NoETL gateway UI (Vite and TypeScript).
+cli,runtime,,https://github.com/noetl/cli,NoETL command line interface (Rust crate `noetl`).
+ehdb,runtime,HDB,https://github.com/noetl/ehdb,Arrow-native distributed database and catalog platform. Also called HDB.
+ehgraph,runtime,HGraph,https://github.com/noetl/ehgraph,Event Horizon Graph Database. Also called HGraph.
+catalog,runtime,,https://github.com/noetl/catalog,"Event-sourced catalog of NoETL internal resources, persisted through EHDB."
+tools,runtime,,https://github.com/noetl/tools,"Tool and plugin crate (http, postgres, duckdb, python, and others)."
+signal-mesh,runtime,,https://github.com/noetl/signal-mesh,Tiered agent mesh over an EHDB-shaped event log.
+doctor,runtime,,https://github.com/noetl/doctor,Out-of-process runtime reaper and self-healing surface around the Rust CLI.
+travel,runtime,,https://github.com/noetl/travel,Muno / Adiona trip-planner frontend and hospitality playbooks.
+e2e,runtime,,https://github.com/noetl/e2e,End-to-end test suite (Kind and cluster validation).
+noetl.ai,runtime,,https://github.com/noetl/noetl.ai,Version-accurate NoETL DSL knowledge base. Private repository as of the 2026-12-01 inventory.
+quantum,runtime,,https://github.com/noetl/quantum,"Quantum circuit optimization, compilation, and verification orchestrated by NoETL."
+ops,infra,,https://github.com/noetl/ops,"CI templates, workflows, Helm charts, Kubernetes manifests, and container images."
+apt,infra,,https://github.com/noetl/apt,Debian and APT package repository for NoETL.
+homebrew-tap,infra,,https://github.com/noetl/homebrew-tap,Homebrew tap for noetlctl.
+docs,docs,,https://github.com/noetl/docs,Documentation site published on noetl.dev.
+book,docs,,https://github.com/noetl/book,mdBook and install-path coverage.

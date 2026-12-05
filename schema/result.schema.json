@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/noetl/benchmarks/raw/main/schema/result.schema.json",
+  "title": "NoETL benchmark result",
+  "description": "One measured number for one component version. On disk this is a single CSV row in components/<component>/<version>/results.csv. The CSV flattens machine into machine_name, machine_arch, machine_cpu, machine_cores, and machine_ram_gb. run_url and notes are empty strings in CSV when omitted. Metric names and units are the catalog in schema/metrics.csv.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "recorded_at",
+    "component",
+    "version",
+    "commit_sha",
+    "machine",
+    "command",
+    "metric",
+    "value",
+    "unit"
+  ],
+  "properties": {
+    "recorded_at": {
+      "type": "string",
+      "description": "Calendar date the measurement was taken, YYYY-MM-DD.",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "component": {
+      "type": "string",
+      "description": "Directory name under components/. Must match schema/components.csv.",
+      "enum": [
+        "noetl",
+        "server",
+        "worker",
+        "gateway",
+        "gui",
+        "cli",
+        "ehdb",
+        "ehgraph",
+        "catalog",
+        "tools",
+        "signal-mesh",
+        "doctor",
+        "travel",
+        "e2e",
+        "noetl.ai",
+        "quantum",
+        "ops",
+        "apt",
+        "homebrew-tap",
+        "docs",
+        "book"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "description": "The component's git release tag (vMAJOR.MINOR.PATCH, optional prerelease suffix), or unreleased- plus the first 12 lowercase hex digits of commit_sha.",
+      "pattern": "^(unreleased-[0-9a-f]{12}|v[0-9]+\\.[0-9]+\\.[0-9]+([-+][0-9A-Za-z.]+)?)$"
+    },
+    "commit_sha": {
+      "type": "string",
+      "description": "Full lowercase commit SHA that was built and measured. For a release tag this is the commit the tag points at.",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "machine": {
+      "type": "object",
+      "description": "The machine the command ran on. No IP addresses, private DNS names, or secrets.",
+      "additionalProperties": false,
+      "required": ["name", "arch", "cpu", "cores", "ram_gb"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Short stable label, lowercase. Use ms-a2 for the amd64 MS-A2 AMD box and mac-studio for the arm64 Mac Studio.",
+          "minLength": 1,
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$"
+        },
+        "arch": {
+          "type": "string",
+          "description": "amd64 (uname x86_64) or arm64 (uname aarch64 or arm64).",
+          "enum": ["amd64", "arm64"]
+        },
+        "cpu": {
+          "type": "string",
+          "description": "CPU model string copied from the machine (lscpu model name, or sysctl machdep.cpu.brand_string).",
+          "minLength": 1
+        },
+        "cores": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Online logical CPUs, read from the machine."
+        },
+        "ram_gb": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Installed memory in decimal gigabytes, as stated by the machine or the vendor sticker you read. Do not guess."
+        }
+      }
+    },
+    "command": {
+      "type": "string",
+      "description": "The command that produced the number, copied from the shell. Write localhost instead of a numeric address.",
+      "minLength": 1
+    },
+    "metric": {
+      "type": "string",
+      "description": "A name from schema/metrics.csv.",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "value": {
+      "type": "number",
+      "minimum": 0,
+      "description": "The measured number. Not an estimate."
+    },
+    "unit": {
+      "type": "string",
+      "description": "Must match the unit for this metric in schema/metrics.csv.",
+      "enum": ["s", "ms", "bytes", "eps", "qps"]
+    },
+    "run_url": {
+      "type": "string",
+      "description": "GitHub Actions run URL when the number came from CI. Omit in JSON, or leave the CSV cell empty, for a local run.",
+      "pattern": "^https://[^\\s]+$"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Workload, statistic name, concurrency, or a correction. Corrections start with 'correction:'. Use semicolons between facts."
+    }
+  }
+}

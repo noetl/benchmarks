@@ -1,0 +1,38 @@
+metric,unit,category,summary
+build_clean_s,s,build,Wall-clock seconds of a clean build with no reused compilation cache.
+build_incremental_s,s,build,Wall-clock seconds of an incremental rebuild. The command or notes name the file that was touched.
+cargo_check_s,s,cargo,Wall-clock seconds of cargo check.
+cargo_clippy_s,s,cargo,Wall-clock seconds of cargo clippy.
+cargo_bench_compile_s,s,cargo,Wall-clock seconds to compile benches without executing them (cargo bench --no-run).
+binary_size_bytes,bytes,cargo,Size in bytes of one built binary. Notes give the binary path.
+test_unit_s,s,test,Wall-clock seconds of the unit-test suite.
+test_integration_s,s,test,Wall-clock seconds of the integration-test suite.
+test_e2e_s,s,test,Wall-clock seconds of the end-to-end suite.
+test_all_s,s,test,Wall-clock seconds of the full test command when the suites are not split.
+image_build_s,s,image,Wall-clock seconds to build one container image.
+image_size_bytes,bytes,image,Size in bytes of one container image. Notes name the image.
+kind_cluster_create_s,s,cluster,Wall-clock seconds for kind create cluster until the API server accepts requests.
+kind_load_image_s,s,cluster,Wall-clock seconds to load one image into a kind node.
+pod_ready_s,s,cluster,Wall-clock seconds from pod creation until the pod is Ready. Notes name the workload.
+rss_peak_bytes,bytes,resource,Peak resident set size in bytes during the measured command.
+cpu_time_s,s,resource,Total CPU time in seconds (user plus system) consumed by the measured command.
+storage_bytes,bytes,resource,Bytes on disk for the artifact or dataset named in notes.
+ingest_eps,eps,throughput,Sustained event-log ingest throughput in events per second.
+insert_eps,eps,throughput,Sustained insert throughput in elements per second (rows or graph elements or other non-event inserts).
+query_latency_p50_ms,ms,latency,Query latency in milliseconds. 50th percentile.
+query_latency_p95_ms,ms,latency,Query latency in milliseconds. 95th percentile.
+query_latency_p99_ms,ms,latency,Query latency in milliseconds. 99th percentile.
+traversal_latency_p50_ms,ms,latency,Graph traversal latency in milliseconds. 50th percentile.
+traversal_latency_p95_ms,ms,latency,Graph traversal latency in milliseconds. 95th percentile.
+traversal_latency_p99_ms,ms,latency,Graph traversal latency in milliseconds. 99th percentile.
+catalog_lookup_latency_p50_ms,ms,latency,Catalog point-lookup latency in milliseconds. 50th percentile.
+catalog_lookup_latency_p95_ms,ms,latency,Catalog point-lookup latency in milliseconds. 95th percentile.
+catalog_lookup_latency_p99_ms,ms,latency,Catalog point-lookup latency in milliseconds. 99th percentile.
+storage_bytes_per_million,bytes,storage,Bytes of storage per one million events or elements. Notes say which and whether indexes are included.
+startup_s,s,lifecycle,Wall-clock seconds from process start until ready to serve.
+replay_s,s,lifecycle,Wall-clock seconds to replay or catch up. Notes state how much was replayed.
+index_build_s,s,lifecycle,Wall-clock seconds to build one index. Notes name the index.
+concurrent_query_qps,qps,scale,Completed queries per second at the concurrency given in notes.
+concurrent_query_latency_p50_ms,ms,scale,Query latency in milliseconds at the concurrency given in notes. 50th percentile.
+concurrent_query_latency_p95_ms,ms,scale,Query latency in milliseconds at the concurrency given in notes. 95th percentile.
+concurrent_query_latency_p99_ms,ms,scale,Query latency in milliseconds at the concurrency given in notes. 99th percentile.
