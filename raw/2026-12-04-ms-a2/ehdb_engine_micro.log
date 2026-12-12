@@ -1,0 +1,382 @@
+   Compiling half v2.7.1
+   Compiling ahash v0.8.12
+   Compiling ehdb-stream v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-stream)
+   Compiling ehdb-retrieval v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-retrieval)
+   Compiling ehdb-system v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-system)
+   Compiling arrow-buffer v53.4.1
+   Compiling ciborium-ll v0.2.2
+   Compiling ciborium v0.2.2
+   Compiling ehdb-transaction v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-transaction)
+   Compiling arrow-data v53.4.1
+   Compiling criterion v0.5.1
+   Compiling arrow-array v53.4.1
+   Compiling arrow-select v53.4.1
+   Compiling arrow-cast v53.4.1
+   Compiling arrow-ipc v53.4.1
+   Compiling ehdb-reference v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-reference)
+    Finished `bench` profile [optimized] target(s) in 11.26s
+     Running benches/engine_micro.rs (target/release/deps/engine_micro-9d54584ba0b5e8ca)
+Gnuplot not found, using plotters backend
+Benchmarking eventlog/local_reference/append_sustained/200
+Benchmarking eventlog/local_reference/append_sustained/200: Warming up for 300.00 ms
+Benchmarking eventlog/local_reference/append_sustained/200: Collecting 10 samples in estimated 4.4875 s (20 iterations)
+Benchmarking eventlog/local_reference/append_sustained/200: Analyzing
+eventlog/local_reference/append_sustained/200
+                        time:   [218.47 ms 219.91 ms 221.72 ms]
+                        thrpt:  [902.05  elem/s 909.46  elem/s 915.45  elem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+Benchmarking eventlog/durable_segment/append_sustained/200
+Benchmarking eventlog/durable_segment/append_sustained/200: Warming up for 300.00 ms
+
+Warning: Unable to complete 10 samples in 3.0s. You may wish to increase target time to 4.4s or enable flat sampling.
+Benchmarking eventlog/durable_segment/append_sustained/200: Collecting 10 samples in estimated 4.4309 s (55 iterations)
+Benchmarking eventlog/durable_segment/append_sustained/200: Analyzing
+eventlog/durable_segment/append_sustained/200
+                        time:   [80.119 ms 81.435 ms 82.247 ms]
+                        thrpt:  [2.4317 Kelem/s 2.4559 Kelem/s 2.4963 Kelem/s]
+Found 3 outliers among 10 measurements (30.00%)
+  2 (20.00%) low severe
+  1 (10.00%) high mild
+Benchmarking eventlog/local_reference/append_sustained/1000
+Benchmarking eventlog/local_reference/append_sustained/1000: Warming up for 300.00 ms
+
+Warning: Unable to complete 10 samples in 3.0s. You may wish to increase target time to 29.9s.
+Benchmarking eventlog/local_reference/append_sustained/1000: Collecting 10 samples in estimated 29.884 s (10 iterations)
+Benchmarking eventlog/local_reference/append_sustained/1000: Analyzing
+eventlog/local_reference/append_sustained/1000
+                        time:   [2.9833 s 2.9936 s 3.0019 s]
+                        thrpt:  [333.13  elem/s 334.04  elem/s 335.20  elem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) low severe
+Benchmarking eventlog/durable_segment/append_sustained/1000
+Benchmarking eventlog/durable_segment/append_sustained/1000: Warming up for 300.00 ms
+
+Warning: Unable to complete 10 samples in 3.0s. You may wish to increase target time to 4.5s.
+Benchmarking eventlog/durable_segment/append_sustained/1000: Collecting 10 samples in estimated 4.5100 s (10 iterations)
+Benchmarking eventlog/durable_segment/append_sustained/1000: Analyzing
+eventlog/durable_segment/append_sustained/1000
+                        time:   [400.63 ms 406.17 ms 410.56 ms]
+                        thrpt:  [2.4357 Kelem/s 2.4620 Kelem/s 2.4961 Kelem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) low mild
+Benchmarking eventlog/local_reference/append_at_size/100
+Benchmarking eventlog/local_reference/append_at_size/100: Warming up for 300.00 ms
+Benchmarking eventlog/local_reference/append_at_size/100: Collecting 10 samples in estimated 3.0836 s (1760 iterations)
+Benchmarking eventlog/local_reference/append_at_size/100: Analyzing
+eventlog/local_reference/append_at_size/100
+                        time:   [5.0586 ms 7.2493 ms 8.5081 ms]
+                        thrpt:  [117.54  elem/s 137.94  elem/s 197.68  elem/s]
+Benchmarking eventlog/local_reference/append_at_size/1000
+Benchmarking eventlog/local_reference/append_at_size/1000: Warming up for 300.00 ms
+Benchmarking eventlog/local_reference/append_at_size/1000: Collecting 10 samples in estimated 3.0104 s (550 iterations)
+Benchmarking eventlog/local_reference/append_at_size/1000: Analyzing
+eventlog/local_reference/append_at_size/1000
+                        time:   [6.4691 ms 7.1520 ms 7.5514 ms]
+                        thrpt:  [132.43  elem/s 139.82  elem/s 154.58  elem/s]
+Benchmarking eventlog/durable_segment/append_at_size/1000
+Benchmarking eventlog/durable_segment/append_at_size/1000: Warming up for 300.00 ms
+Benchmarking eventlog/durable_segment/append_at_size/1000: Collecting 10 samples in estimated 3.0073 s (7590 iterations)
+Benchmarking eventlog/durable_segment/append_at_size/1000: Analyzing
+eventlog/durable_segment/append_at_size/1000
+                        time:   [400.00 µs 402.01 µs 404.86 µs]
+                        thrpt:  [2.4700 Kelem/s 2.4875 Kelem/s 2.5000 Kelem/s]
+Benchmarking eventlog/durable_segment/append_at_size/5000
+Benchmarking eventlog/durable_segment/append_at_size/5000: Warming up for 300.00 ms
+Benchmarking eventlog/durable_segment/append_at_size/5000: Collecting 10 samples in estimated 3.0000 s (7480 iterations)
+Benchmarking eventlog/durable_segment/append_at_size/5000: Analyzing
+eventlog/durable_segment/append_at_size/5000
+                        time:   [401.26 µs 405.49 µs 410.03 µs]
+                        thrpt:  [2.4388 Kelem/s 2.4662 Kelem/s 2.4921 Kelem/s]
+Benchmarking eventlog/durable_segment/append_rotation/seg_8MiB
+Benchmarking eventlog/durable_segment/append_rotation/seg_8MiB: Warming up for 300.00 ms
+
+Warning: Unable to complete 10 samples in 3.0s. You may wish to increase target time to 4.0s.
+Benchmarking eventlog/durable_segment/append_rotation/seg_8MiB: Collecting 10 samples in estimated 4.0359 s (10 iterations)
+Benchmarking eventlog/durable_segment/append_rotation/seg_8MiB: Analyzing
+eventlog/durable_segment/append_rotation/seg_8MiB
+                        time:   [402.66 ms 404.85 ms 407.11 ms]
+                        thrpt:  [2.4564 Kelem/s 2.4700 Kelem/s 2.4835 Kelem/s]
+Benchmarking eventlog/durable_segment/append_rotation/seg_16KiB
+Benchmarking eventlog/durable_segment/append_rotation/seg_16KiB: Warming up for 300.00 ms
+
+Warning: Unable to complete 10 samples in 3.0s. You may wish to increase target time to 4.1s.
+Benchmarking eventlog/durable_segment/append_rotation/seg_16KiB: Collecting 10 samples in estimated 4.1313 s (10 iterations)
+Benchmarking eventlog/durable_segment/append_rotation/seg_16KiB: Analyzing
+eventlog/durable_segment/append_rotation/seg_16KiB
+                        time:   [403.88 ms 408.04 ms 413.45 ms]
+                        thrpt:  [2.4187 Kelem/s 2.4508 Kelem/s 2.4760 Kelem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking eventlog/durable_segment/cold_replay_open/5000
+Benchmarking eventlog/durable_segment/cold_replay_open/5000: Warming up for 300.00 ms
+Benchmarking eventlog/durable_segment/cold_replay_open/5000: Collecting 10 samples in estimated 3.4056 s (220 iterations)
+Benchmarking eventlog/durable_segment/cold_replay_open/5000: Analyzing
+eventlog/durable_segment/cold_replay_open/5000
+                        time:   [15.430 ms 15.438 ms 15.447 ms]
+                        thrpt:  [323.70 Kelem/s 323.88 Kelem/s 324.03 Kelem/s]
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/100
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/100: Warming up for 300.00 ms
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/100: Collecting 10 samples in estimated 3.0076 s (7315 iterations)
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/100: Analyzing
+eventlog/durable_segment/per_op_open_append_at_size/100
+                        time:   [408.88 µs 419.66 µs 431.50 µs]
+                        thrpt:  [2.3175 Kelem/s 2.3829 Kelem/s 2.4457 Kelem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/2000
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/2000: Warming up for 300.00 ms
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/2000: Collecting 10 samples in estimated 3.0084 s (7315 iterations)
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/2000: Analyzing
+eventlog/durable_segment/per_op_open_append_at_size/2000
+                        time:   [404.19 µs 407.11 µs 412.26 µs]
+                        thrpt:  [2.4257 Kelem/s 2.4564 Kelem/s 2.4741 Kelem/s]
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/10000
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/10000: Warming up for 300.00 ms
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/10000: Collecting 10 samples in estimated 3.0019 s (7315 iterations)
+Benchmarking eventlog/durable_segment/per_op_open_append_at_size/10000: Analyzing
+eventlog/durable_segment/per_op_open_append_at_size/10000
+                        time:   [399.48 µs 406.62 µs 411.94 µs]
+                        thrpt:  [2.4275 Kelem/s 2.4593 Kelem/s 2.5033 Kelem/s]
+
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/100
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/100: Warming up for 300.00 ms
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/100: Collecting 10 samples in estimated 3.0284 s (2640 iterations)
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/100: Analyzing
+eventlog_shared_tier/durable_segment_shared/append_at_size/100
+                        time:   [1.1633 ms 1.1728 ms 1.1855 ms]
+                        thrpt:  [843.53  elem/s 852.65  elem/s 859.64  elem/s]
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/2000
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/2000: Warming up for 300.00 ms
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/2000: Collecting 10 samples in estimated 3.0184 s (2530 iterations)
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/2000: Analyzing
+eventlog_shared_tier/durable_segment_shared/append_at_size/2000
+                        time:   [1.1522 ms 1.1686 ms 1.1815 ms]
+                        thrpt:  [846.40  elem/s 855.73  elem/s 867.88  elem/s]
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/10000
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/10000: Warming up for 300.00 ms
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/10000: Collecting 10 samples in estimated 3.0280 s (2640 iterations)
+Benchmarking eventlog_shared_tier/durable_segment_shared/append_at_size/10000: Analyzing
+eventlog_shared_tier/durable_segment_shared/append_at_size/10000
+                        time:   [1.1529 ms 1.1638 ms 1.1753 ms]
+                        thrpt:  [850.84  elem/s 859.24  elem/s 867.37  elem/s]
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/100
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/100: Warming up for 300.00 ms
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/100: Collecting 10 samples in estimated 3.0274 s (2530 iterations)
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/100: Analyzing
+eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/100
+                        time:   [1.1678 ms 1.1795 ms 1.1981 ms]
+                        thrpt:  [834.66  elem/s 847.85  elem/s 856.34  elem/s]
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/2000
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/2000: Warming up for 300.00 ms
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/2000: Collecting 10 samples in estimated 3.0172 s (2585 iterations)
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/2000: Analyzing
+eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/2000
+                        time:   [1.1604 ms 1.2151 ms 1.3189 ms]
+                        thrpt:  [758.21  elem/s 822.98  elem/s 861.81  elem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/10000
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/10000: Warming up for 300.00 ms
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/10000: Collecting 10 samples in estimated 3.1215 s (1210 iterations)
+Benchmarking eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/10000: Analyzing
+eventlog_shared_tier/durable_segment_shared/per_op_open_append_at_size/10000
+                        time:   [2.0982 ms 2.4039 ms 2.7895 ms]
+                        thrpt:  [358.49  elem/s 416.00  elem/s 476.61  elem/s]
+
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/200
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/200: Warming up for 100.00 ms
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/200: Collecting 10 samples in estimated 2.9972 s (20 iterations)
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/200: Analyzing
+eventlog_segment_gc/durable_segment/reclaim_at_size/200
+                        time:   [2.2355 ms 3.0826 ms 3.9881 ms]
+                        thrpt:  [250.75  elem/s 324.41  elem/s 447.33  elem/s]
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/800
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/800: Warming up for 100.00 ms
+
+Warning: Unable to complete 10 samples in 2.0s. You may wish to increase target time to 6.6s.
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/800: Collecting 10 samples in estimated 6.6368 s (10 iterations)
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/800: Analyzing
+eventlog_segment_gc/durable_segment/reclaim_at_size/800
+                        time:   [3.6273 ms 5.2055 ms 7.2028 ms]
+                        thrpt:  [138.84  elem/s 192.10  elem/s 275.68  elem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/2000
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/2000: Warming up for 100.00 ms
+
+Warning: Unable to complete 10 samples in 2.0s. You may wish to increase target time to 15.9s.
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/2000: Collecting 10 samples in estimated 15.878 s (10 iterations)
+Benchmarking eventlog_segment_gc/durable_segment/reclaim_at_size/2000: Analyzing
+eventlog_segment_gc/durable_segment/reclaim_at_size/2000
+                        time:   [6.0262 ms 7.0991 ms 8.7939 ms]
+                        thrpt:  [113.71  elem/s 140.86  elem/s 165.94  elem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking eventlog_segment_gc/durable_segment/retention_reclaim_at_size/200
+Benchmarking eventlog_segment_gc/durable_segment/retention_reclaim_at_size/200: Warming up for 100.00 ms
+Benchmarking eventlog_segment_gc/durable_segment/retention_reclaim_at_size/200: Collecting 10 samples in estimated 3.4660 s (20 iterations)
+Benchmarking eventlog_segment_gc/durable_segment/retention_reclaim_at_size/200: Analyzing
+eventlog_segment_gc/durable_segment/retention_reclaim_at_size/200
+                        time:   [1.4835 ms 1.8206 ms 2.1809 ms]
+                        thrpt:  [458.53  elem/s 549.28  elem/s 674.07  elem/s]
+Benchmarking eventlog_segment_gc/durable_segment/retention_reclaim_at_size/800
+Benchmarking eventlog_segment_gc/durable_segment/retention_reclaim_at_size/800: Warming up for 100.00 ms
+
+Warning: Unable to complete 10 samples in 2.0s. You may wish to increase target time to 7.8s.
+Benchmarking eventlog_segment_gc/durable_segment/retention_reclaim_at_size/800: Collecting 10 samples in estimated 7.8038 s (10 iterations)
+Benchmarking eventlog_segment_gc/durable_segment/retention_reclaim_at_size/800: Analyzing
+eventlog_segment_gc/durable_segment/retention_reclaim_at_size/800
+                        time:   [2.6075 ms 3.7536 ms 5.3148 ms]
+                        thrpt:  [188.15  elem/s 266.41  elem/s 383.50  elem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+
+Benchmarking eventlog_shared_tier_gc/durable_segment_shared/reclaim_shard_at_size/50
+Benchmarking eventlog_shared_tier_gc/durable_segment_shared/reclaim_shard_at_size/50: Warming up for 100.00 ms
+Benchmarking eventlog_shared_tier_gc/durable_segment_shared/reclaim_shard_at_size/50: Collecting 10 samples in estimated 3.5071 s (20 iterations)
+Benchmarking eventlog_shared_tier_gc/durable_segment_shared/reclaim_shard_at_size/50: Analyzing
+eventlog_shared_tier_gc/durable_segment_shared/reclaim_shard_at_size/50
+                        time:   [3.9209 ms 6.7427 ms 10.891 ms]
+                        thrpt:  [91.823  elem/s 148.31  elem/s 255.04  elem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high severe
+Benchmarking eventlog_shared_tier_gc/durable_segment_shared/reclaim_shard_at_size/150
+Benchmarking eventlog_shared_tier_gc/durable_segment_shared/reclaim_shard_at_size/150: Warming up for 100.00 ms
+
+Warning: Unable to complete 10 samples in 2.0s. You may wish to increase target time to 3.9s.
+Benchmarking eventlog_shared_tier_gc/durable_segment_shared/reclaim_shard_at_size/150: Collecting 10 samples in estimated 3.8582 s (10 iterations)
+Benchmarking eventlog_shared_tier_gc/durable_segment_shared/reclaim_shard_at_size/150: Analyzing
+eventlog_shared_tier_gc/durable_segment_shared/reclaim_shard_at_size/150
+                        time:   [6.4935 ms 8.9777 ms 11.687 ms]
+                        thrpt:  [85.565  elem/s 111.39  elem/s 154.00  elem/s]
+
+Benchmarking projection/apply_fold/500
+Benchmarking projection/apply_fold/500: Warming up for 300.00 ms
+
+Warning: Unable to complete 10 samples in 3.0s. You may wish to increase target time to 3.2s or enable flat sampling.
+Benchmarking projection/apply_fold/500: Collecting 10 samples in estimated 3.2298 s (55 iterations)
+Benchmarking projection/apply_fold/500: Analyzing
+projection/apply_fold/500
+                        time:   [53.154 ms 55.004 ms 56.694 ms]
+                        thrpt:  [8.8193 Kelem/s 9.0902 Kelem/s 9.4066 Kelem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) low mild
+Benchmarking projection/apply_fold/2000
+Benchmarking projection/apply_fold/2000: Warming up for 300.00 ms
+Benchmarking projection/apply_fold/2000: Collecting 10 samples in estimated 5.0961 s (20 iterations)
+Benchmarking projection/apply_fold/2000: Analyzing
+projection/apply_fold/2000
+                        time:   [242.20 ms 253.75 ms 265.60 ms]
+                        thrpt:  [7.5301 Kelem/s 7.8818 Kelem/s 8.2575 Kelem/s]
+Benchmarking projection/checkpoint_read/at_1000
+Benchmarking projection/checkpoint_read/at_1000: Warming up for 300.00 ms
+Benchmarking projection/checkpoint_read/at_1000: Collecting 10 samples in estimated 3.2564 s (605 iterations)
+Benchmarking projection/checkpoint_read/at_1000: Analyzing
+projection/checkpoint_read/at_1000
+                        time:   [4.4330 ms 4.8601 ms 5.2220 ms]
+                        thrpt:  [191.50  elem/s 205.76  elem/s 225.58  elem/s]
+Found 4 outliers among 10 measurements (40.00%)
+  2 (20.00%) low severe
+  2 (20.00%) high mild
+
+Benchmarking kv/put_sustained/200
+Benchmarking kv/put_sustained/200: Warming up for 300.00 ms
+
+Warning: Unable to complete 10 samples in 3.0s. You may wish to increase target time to 3.2s.
+Benchmarking kv/put_sustained/200: Collecting 10 samples in estimated 3.1544 s (10 iterations)
+Benchmarking kv/put_sustained/200: Analyzing
+kv/put_sustained/200    time:   [376.26 ms 406.80 ms 445.88 ms]
+                        thrpt:  [448.55  elem/s 491.64  elem/s 531.55  elem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+Benchmarking kv/put_sustained/1000
+Benchmarking kv/put_sustained/1000: Warming up for 300.00 ms
+
+Warning: Unable to complete 10 samples in 3.0s. You may wish to increase target time to 48.0s.
+Benchmarking kv/put_sustained/1000: Collecting 10 samples in estimated 48.019 s (10 iterations)
+Benchmarking kv/put_sustained/1000: Analyzing
+kv/put_sustained/1000   time:   [5.0984 s 5.1893 s 5.2935 s]
+                        thrpt:  [188.91  elem/s 192.70  elem/s 196.14  elem/s]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+Benchmarking kv/get/at_size/1000
+Benchmarking kv/get/at_size/1000: Warming up for 300.00 ms
+Benchmarking kv/get/at_size/1000: Collecting 10 samples in estimated 3.0026 s (495 iterations)
+Benchmarking kv/get/at_size/1000: Analyzing
+kv/get/at_size/1000     time:   [5.4585 ms 5.8774 ms 6.4851 ms]
+                        thrpt:  [154.20  elem/s 170.14  elem/s 183.20  elem/s]
+Benchmarking kv/scan_bucket/at_size/1000
+Benchmarking kv/scan_bucket/at_size/1000: Warming up for 300.00 ms
+Benchmarking kv/scan_bucket/at_size/1000: Collecting 10 samples in estimated 3.2477 s (440 iterations)
+Benchmarking kv/scan_bucket/at_size/1000: Analyzing
+kv/scan_bucket/at_size/1000
+                        time:   [5.8774 ms 6.8342 ms 7.2972 ms]
+                        thrpt:  [137.04  elem/s 146.32  elem/s 170.14  elem/s]
+Benchmarking kv/cas_check/at_size/1000
+Benchmarking kv/cas_check/at_size/1000: Warming up for 300.00 ms
+Benchmarking kv/cas_check/at_size/1000: Collecting 10 samples in estimated 3.1763 s (550 iterations)
+Benchmarking kv/cas_check/at_size/1000: Analyzing
+kv/cas_check/at_size/1000
+                        time:   [5.1273 ms 5.3111 ms 5.5686 ms]
+                        thrpt:  [179.58  elem/s 188.28  elem/s 195.03  elem/s]
+
+Benchmarking object/put_small_4KiB
+Benchmarking object/put_small_4KiB: Warming up for 300.00 ms
+Benchmarking object/put_small_4KiB: Collecting 10 samples in estimated 3.1072 s (770 iterations)
+Benchmarking object/put_small_4KiB: Analyzing
+object/put_small_4KiB   time:   [2.7824 ms 3.4571 ms 4.0751 ms]
+                        thrpt:  [981.58 KiB/s 1.1299 MiB/s 1.4039 MiB/s]
+Benchmarking object/put_large_1MiB
+Benchmarking object/put_large_1MiB: Warming up for 300.00 ms
+Benchmarking object/put_large_1MiB: Collecting 10 samples in estimated 3.2488 s (660 iterations)
+Benchmarking object/put_large_1MiB: Analyzing
+object/put_large_1MiB   time:   [4.4536 ms 4.8263 ms 5.2482 ms]
+                        thrpt:  [190.54 MiB/s 207.20 MiB/s 224.54 MiB/s]
+Benchmarking object/get_verify_small/at_size_200
+Benchmarking object/get_verify_small/at_size_200: Warming up for 300.00 ms
+Benchmarking object/get_verify_small/at_size_200: Collecting 10 samples in estimated 3.0503 s (2365 iterations)
+Benchmarking object/get_verify_small/at_size_200: Analyzing
+object/get_verify_small/at_size_200
+                        time:   [1.2327 ms 1.2821 ms 1.3460 ms]
+                        thrpt:  [742.96  elem/s 779.98  elem/s 811.25  elem/s]
+Found 2 outliers among 10 measurements (20.00%)
+  2 (20.00%) high mild
+Benchmarking object/locate/at_size_200
+Benchmarking object/locate/at_size_200: Warming up for 300.00 ms
+Benchmarking object/locate/at_size_200: Collecting 10 samples in estimated 3.0030 s (2310 iterations)
+Benchmarking object/locate/at_size_200: Analyzing
+object/locate/at_size_200
+                        time:   [1.2211 ms 1.3332 ms 1.4032 ms]
+                        thrpt:  [712.67  elem/s 750.05  elem/s 818.95  elem/s]
+Benchmarking object/list_prefix/at_size_200
+Benchmarking object/list_prefix/at_size_200: Warming up for 300.00 ms
+Benchmarking object/list_prefix/at_size_200: Collecting 10 samples in estimated 3.0669 s (2365 iterations)
+Benchmarking object/list_prefix/at_size_200: Analyzing
+object/list_prefix/at_size_200
+                        time:   [1.2521 ms 1.3110 ms 1.3945 ms]
+                        thrpt:  [717.11  elem/s 762.78  elem/s 798.64  elem/s]
+Found 2 outliers among 10 measurements (20.00%)
+  1 (10.00%) low severe
+  1 (10.00%) high mild
+
+Benchmarking vector/upsert/at_catalog/256
+Benchmarking vector/upsert/at_catalog/256: Warming up for 300.00 ms
+Benchmarking vector/upsert/at_catalog/256: Collecting 10 samples in estimated 2.3551 s (30 iterations)
+Benchmarking vector/upsert/at_catalog/256: Analyzing
+vector/upsert/at_catalog/256
+                        time:   [72.705 ms 79.037 ms 85.658 ms]
+                        thrpt:  [11.674  elem/s 12.652  elem/s 13.754  elem/s]
+Benchmarking vector/query_topk10/128
+Benchmarking vector/query_topk10/128: Warming up for 300.00 ms
+Benchmarking vector/query_topk10/128: Collecting 10 samples in estimated 3.8521 s (110 iterations)
+Benchmarking vector/query_topk10/128: Analyzing
+vector/query_topk10/128 time:   [34.251 ms 36.509 ms 39.334 ms]
+                        thrpt:  [25.424  elem/s 27.390  elem/s 29.196  elem/s]
+Benchmarking vector/query_topk10/512
+Benchmarking vector/query_topk10/512: Warming up for 300.00 ms
+Benchmarking vector/query_topk10/512: Collecting 10 samples in estimated 2.5282 s (20 iterations)
+Benchmarking vector/query_topk10/512: Analyzing
+vector/query_topk10/512 time:   [128.17 ms 136.18 ms 144.08 ms]
+                        thrpt:  [6.9405  elem/s 7.3431  elem/s 7.8023  elem/s]
+

@@ -1,0 +1,2 @@
+./run_benches.sh: line 49: cargo: command not found
+./run_benches.sh: line 49: rustc: command not found

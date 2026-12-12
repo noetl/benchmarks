@@ -1,0 +1,46 @@
+   Compiling ehdb-storage v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-storage)
+    Finished `bench` profile [optimized] target(s) in 0.49s
+     Running benches/local_store.rs (target/release/deps/local_store-8db1e6ac74590086)
+Gnuplot not found, using plotters backend
+Benchmarking local_object_store/put_get_verified_100
+Benchmarking local_object_store/put_get_verified_100: Warming up for 3.0000 s
+Benchmarking local_object_store/put_get_verified_100: Collecting 10 samples in estimated 8.3604 s (110 iterations)
+Benchmarking local_object_store/put_get_verified_100: Analyzing
+local_object_store/put_get_verified_100
+                        time:   [76.004 ms 76.350 ms 76.682 ms]
+
+Benchmarking placement_policy_validate_1000
+Benchmarking placement_policy_validate_1000: Warming up for 3.0000 s
+Benchmarking placement_policy_validate_1000: Collecting 100 samples in estimated 5.8439 s (10k iterations)
+Benchmarking placement_policy_validate_1000: Analyzing
+placement_policy_validate_1000
+                        time:   [730.45 µs 801.16 µs 865.86 µs]
+Found 31 outliers among 100 measurements (31.00%)
+  6 (6.00%) low severe
+  7 (7.00%) low mild
+  18 (18.00%) high severe
+
+Benchmarking replication_plan_1000
+Benchmarking replication_plan_1000: Warming up for 3.0000 s
+Benchmarking replication_plan_1000: Collecting 100 samples in estimated 5.1484 s (2300 iterations)
+Benchmarking replication_plan_1000: Analyzing
+replication_plan_1000   time:   [2.0989 ms 2.1731 ms 2.2492 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  8 (8.00%) high mild
+
+Benchmarking replica_registry_register_1000
+Benchmarking replica_registry_register_1000: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 6.1s, enable flat sampling, or reduce sample count to 60.
+Benchmarking replica_registry_register_1000: Collecting 100 samples in estimated 6.1049 s (5050 iterations)
+Benchmarking replica_registry_register_1000: Analyzing
+replica_registry_register_1000
+                        time:   [1.1807 ms 1.2350 ms 1.2940 ms]
+
+Benchmarking replication_plan_from_registry_1000
+Benchmarking replication_plan_from_registry_1000: Warming up for 3.0000 s
+Benchmarking replication_plan_from_registry_1000: Collecting 100 samples in estimated 5.0855 s (1500 iterations)
+Benchmarking replication_plan_from_registry_1000: Analyzing
+replication_plan_from_registry_1000
+                        time:   [3.3675 ms 3.4906 ms 3.6104 ms]
+

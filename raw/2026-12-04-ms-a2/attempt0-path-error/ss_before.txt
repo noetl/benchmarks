@@ -1,0 +1,28 @@
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                  
+LISTEN 0      4096       [ip]:42341      [ip]:*    users:(("rootlessport",pid=23983,fd=31))
+LISTEN 0      4096   [ip]:53         [ip]:*                                            
+LISTEN 0      4096       [ip]:631        [ip]:*                                            
+LISTEN 0      4096      [ip]:53         [ip]:*                                            
+LISTEN 0      4096       [ip]:30124      [ip]:*    users:(("rootlessport",pid=23983,fd=30))
+LISTEN 0      2048         [ip]:8080       [ip]:*                                            
+LISTEN 0      4096         [ip]:22         [ip]:*                                            
+LISTEN 0      4096               *:30123            *:*    users:(("rootlessport",pid=23983,fd=18))
+LISTEN 0      4096               *:30081            *:*    users:(("rootlessport",pid=23983,fd=17))
+LISTEN 0      4096               *:30633            *:*    users:(("rootlessport",pid=23983,fd=20))
+LISTEN 0      4096               *:30634            *:*    users:(("rootlessport",pid=23983,fd=19))
+LISTEN 0      4096               *:32555            *:*    users:(("rootlessport",pid=23983,fd=22))
+LISTEN 0      4096               *:30900            *:*    users:(("rootlessport",pid=23983,fd=21))
+LISTEN 0      4096           [::1]:631           [::]:*                                            
+LISTEN 0      4096               *:54321            *:*    users:(("rootlessport",pid=23983,fd=29))
+LISTEN 0      4096               *:15000            *:*    users:(("rootlessport",pid=23983,fd=16))
+LISTEN 0      4096               *:8222             *:*    users:(("rootlessport",pid=23983,fd=13))
+LISTEN 0      4096               *:9000             *:*    users:(("rootlessport",pid=23983,fd=15))
+LISTEN 0      4096               *:38080            *:*    users:(("rootlessport",pid=23983,fd=27))
+LISTEN 0      4096               *:38090            *:*    users:(("rootlessport",pid=23983,fd=26))
+LISTEN 0      4096               *:4222             *:*    users:(("rootlessport",pid=23983,fd=11))
+LISTEN 0      4096               *:8082             *:*    users:(("rootlessport",pid=23983,fd=12))
+LISTEN 0      4096               *:39428            *:*    users:(("rootlessport",pid=23983,fd=28))
+LISTEN 0      4096            [::]:22            [::]:*                                            
+LISTEN 0      4096               *:32888            *:*    users:(("rootlessport",pid=23983,fd=23))
+LISTEN 0      4096               *:32999            *:*    users:(("rootlessport",pid=23983,fd=24))
+LISTEN 0      4096               *:33000            *:*    users:(("rootlessport",pid=23983,fd=25))

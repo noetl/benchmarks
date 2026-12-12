@@ -1,0 +1,9 @@
+2026-12-04T23:55:44Z START pid=1621429 load=20.96 23.99 24.33 34/1232 1621432
+2026-12-04T23:55:44Z waiting: load=20.96 23.99 24.33 34/1232 1621439; top: 2476 vina_1.2.7_linu;99.9 python; 5.5 sshd;
+2026-12-04T23:58:44Z BEGIN ehgraph_compile load=3.15 15.08 20.90 2/1194 1637251 :: cargo bench -p ehgraph --bench perf --no-run
+2026-12-04T23:58:59Z END ehgraph_compile rc=0 load=4.01 14.70 20.68 1/1155 1641696
+2026-12-04T23:58:59Z BEGIN ehgraph_perf_50k load=4.01 14.70 20.68 1/1155 1641700 :: cargo bench -p ehgraph --bench perf -- --elements 50000 --check --json [home]/bench-scratch/2026-12-04/logs/ehgraph_retry/ehgraph_perf_50k.json
+2026-12-04T23:59:01Z END ehgraph_perf_50k rc=0 load=4.01 14.70 20.68 1/1198 1641897
+2026-12-04T23:59:01Z BEGIN ehgraph_perf_1m load=4.01 14.70 20.68 1/1198 1641901 :: cargo bench -p ehgraph --bench perf -- --elements 1000000 --check --json [home]/bench-scratch/2026-12-04/logs/ehgraph_retry/ehgraph_perf_1m.json
+2026-12-04T23:59:40Z END ehgraph_perf_1m rc=0 load=2.86 13.06 19.87 2/1172 1645190
+2026-12-04T23:59:40Z DONE

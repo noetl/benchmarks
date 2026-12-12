@@ -1,0 +1,145 @@
+   Compiling ehdb-l0 v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-l0)
+    Finished `bench` profile [optimized] target(s) in 0.48s
+     Running benches/vector_query.rs (target/release/deps/vector_query-992baeb954af32ab)
+Gnuplot not found, using plotters backend
+Benchmarking vector_query_vs_live_points/100
+Benchmarking vector_query_vs_live_points/100: Warming up for 3.0000 s
+Benchmarking vector_query_vs_live_points/100: Collecting 100 samples in estimated 5.0097 s (202k iterations)
+Benchmarking vector_query_vs_live_points/100: Analyzing
+vector_query_vs_live_points/100
+                        time:   [24.676 µs 24.744 µs 24.836 µs]
+                        thrpt:  [4.0264 Melem/s 4.0414 Melem/s 4.0525 Melem/s]
+Found 15 outliers among 100 measurements (15.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+  10 (10.00%) high severe
+Benchmarking vector_query_vs_live_points/1000
+Benchmarking vector_query_vs_live_points/1000: Warming up for 3.0000 s
+Benchmarking vector_query_vs_live_points/1000: Collecting 100 samples in estimated 5.3986 s (1100 iterations)
+Benchmarking vector_query_vs_live_points/1000: Analyzing
+vector_query_vs_live_points/1000
+                        time:   [4.9139 ms 4.9161 ms 4.9192 ms]
+                        thrpt:  [203.28 Kelem/s 203.42 Kelem/s 203.51 Kelem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking vector_query_vs_live_points/5000
+Benchmarking vector_query_vs_live_points/5000: Warming up for 3.0000 s
+Benchmarking vector_query_vs_live_points/5000: Collecting 100 samples in estimated 8.6446 s (200 iterations)
+Benchmarking vector_query_vs_live_points/5000: Analyzing
+vector_query_vs_live_points/5000
+                        time:   [42.999 ms 43.017 ms 43.036 ms]
+                        thrpt:  [116.18 Kelem/s 116.23 Kelem/s 116.28 Kelem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+
+Benchmarking vector_query_vs_dimension/32
+Benchmarking vector_query_vs_dimension/32: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 8.3s, enable flat sampling, or reduce sample count to 50.
+Benchmarking vector_query_vs_dimension/32: Collecting 100 samples in estimated 8.2896 s (5050 iterations)
+Benchmarking vector_query_vs_dimension/32: Analyzing
+vector_query_vs_dimension/32
+                        time:   [1.6361 ms 1.6376 ms 1.6388 ms]
+                        thrpt:  [610.19 Kelem/s 610.65 Kelem/s 611.20 Kelem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  5 (5.00%) low severe
+  2 (2.00%) low mild
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+Benchmarking vector_query_vs_dimension/128
+Benchmarking vector_query_vs_dimension/128: Warming up for 3.0000 s
+Benchmarking vector_query_vs_dimension/128: Collecting 100 samples in estimated 5.4309 s (1100 iterations)
+Benchmarking vector_query_vs_dimension/128: Analyzing
+vector_query_vs_dimension/128
+                        time:   [4.9267 ms 4.9281 ms 4.9296 ms]
+                        thrpt:  [202.86 Kelem/s 202.92 Kelem/s 202.98 Kelem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+Benchmarking vector_query_vs_dimension/384
+Benchmarking vector_query_vs_dimension/384: Warming up for 3.0000 s
+Benchmarking vector_query_vs_dimension/384: Collecting 100 samples in estimated 5.4468 s (400 iterations)
+Benchmarking vector_query_vs_dimension/384: Analyzing
+vector_query_vs_dimension/384
+                        time:   [13.607 ms 13.610 ms 13.614 ms]
+                        thrpt:  [73.456 Kelem/s 73.473 Kelem/s 73.490 Kelem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) low severe
+  2 (2.00%) low mild
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking vector_query_vs_dimension/1024
+Benchmarking vector_query_vs_dimension/1024: Warming up for 3.0000 s
+Benchmarking vector_query_vs_dimension/1024: Collecting 100 samples in estimated 7.1050 s (200 iterations)
+Benchmarking vector_query_vs_dimension/1024: Analyzing
+vector_query_vs_dimension/1024
+                        time:   [35.440 ms 35.482 ms 35.519 ms]
+                        thrpt:  [28.154 Kelem/s 28.183 Kelem/s 28.217 Kelem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  1 (1.00%) low severe
+  5 (5.00%) high mild
+  4 (4.00%) high severe
+
+  [1x500ops] sealed parts=0 stored records=0 superseded=0
+Benchmarking vector_query_vs_oplog_depth/1x500ops
+Benchmarking vector_query_vs_oplog_depth/1x500ops: Warming up for 3.0000 s
+Benchmarking vector_query_vs_oplog_depth/1x500ops: Collecting 100 samples in estimated 5.5090 s (40k iterations)
+Benchmarking vector_query_vs_oplog_depth/1x500ops: Analyzing
+vector_query_vs_oplog_depth/1x500ops
+                        time:   [135.84 µs 135.92 µs 136.00 µs]
+                        thrpt:  [3.6765 Melem/s 3.6788 Melem/s 3.6808 Melem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+  [4x500ops] sealed parts=3 stored records=1536 superseded=0
+Benchmarking vector_query_vs_oplog_depth/4x500ops
+Benchmarking vector_query_vs_oplog_depth/4x500ops: Warming up for 3.0000 s
+Benchmarking vector_query_vs_oplog_depth/4x500ops: Collecting 100 samples in estimated 5.6802 s (400 iterations)
+Benchmarking vector_query_vs_oplog_depth/4x500ops: Analyzing
+vector_query_vs_oplog_depth/4x500ops
+                        time:   [14.197 ms 14.205 ms 14.215 ms]
+                        thrpt:  [35.174 Kelem/s 35.199 Kelem/s 35.220 Kelem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  1 (1.00%) low severe
+  1 (1.00%) low mild
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+  [10x500ops] sealed parts=9 stored records=4608 superseded=0
+Benchmarking vector_query_vs_oplog_depth/10x500ops
+Benchmarking vector_query_vs_oplog_depth/10x500ops: Warming up for 3.0000 s
+Benchmarking vector_query_vs_oplog_depth/10x500ops: Collecting 100 samples in estimated 8.4755 s (200 iterations)
+Benchmarking vector_query_vs_oplog_depth/10x500ops: Analyzing
+vector_query_vs_oplog_depth/10x500ops
+                        time:   [42.172 ms 42.189 ms 42.207 ms]
+                        thrpt:  [11.846 Kelem/s 11.851 Kelem/s 11.856 Kelem/s]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+  (compaction drained 1 merge(s) before the `10x500ops_merged` row)
+  [10x500ops_merged] sealed parts=3 stored records=1404 superseded=3596
+Benchmarking vector_query_vs_oplog_depth/10x500ops_merged
+Benchmarking vector_query_vs_oplog_depth/10x500ops_merged: Warming up for 3.0000 s
+Benchmarking vector_query_vs_oplog_depth/10x500ops_merged: Collecting 100 samples in estimated 5.2226 s (400 iterations)
+Benchmarking vector_query_vs_oplog_depth/10x500ops_merged: Analyzing
+vector_query_vs_oplog_depth/10x500ops_merged
+                        time:   [12.957 ms 12.960 ms 12.965 ms]
+                        thrpt:  [38.564 Kelem/s 38.579 Kelem/s 38.591 Kelem/s]
+Found 9 outliers among 100 measurements (9.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+  6 (6.00%) high severe
+  (compaction drained 2 merge(s) before the `10x500ops_merged_tuned` row)
+  [10x500ops_merged_tuned] sealed parts=1 stored records=500 superseded=4500
+Benchmarking vector_query_vs_oplog_depth/10x500ops_merged_tuned
+Benchmarking vector_query_vs_oplog_depth/10x500ops_merged_tuned: Warming up for 3.0000 s
+Benchmarking vector_query_vs_oplog_depth/10x500ops_merged_tuned: Collecting 100 samples in estimated 5.1857 s (1100 iterations)
+Benchmarking vector_query_vs_oplog_depth/10x500ops_merged_tuned: Analyzing
+vector_query_vs_oplog_depth/10x500ops_merged_tuned
+                        time:   [4.6791 ms 4.6807 ms 4.6824 ms]
+                        thrpt:  [106.78 Kelem/s 106.82 Kelem/s 106.86 Kelem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) low mild
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+

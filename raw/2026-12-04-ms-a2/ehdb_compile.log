@@ -1,0 +1,217 @@
+   Compiling proc-macro2 v1.0.106
+   Compiling unicode-ident v1.0.24
+   Compiling quote v1.0.45
+   Compiling cfg-if v1.0.4
+   Compiling libc v0.2.186
+   Compiling serde_core v1.0.228
+   Compiling serde v1.0.228
+   Compiling autocfg v1.5.1
+   Compiling itoa v1.0.18
+   Compiling zerocopy v0.8.52
+   Compiling libm v0.2.16
+   Compiling memchr v2.8.2
+   Compiling once_cell v1.21.4
+   Compiling version_check v0.9.5
+   Compiling bytes v1.12.0
+   Compiling zmij v1.0.21
+   Compiling serde_json v1.0.150
+   Compiling typenum v1.20.1
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.9
+   Compiling cpufeatures v0.2.17
+   Compiling crossbeam-utils v0.8.21
+   Compiling pin-project-lite v0.2.17
+   Compiling regex-syntax v0.8.11
+   Compiling getrandom v0.3.4
+   Compiling base64 v0.22.1
+   Compiling rayon-core v1.13.0
+   Compiling either v1.16.0
+   Compiling futures-core v0.3.32
+   Compiling anstyle v1.0.14
+   Compiling plotters-backend v0.3.7
+   Compiling ciborium-io v0.2.2
+   Compiling clap_lex v1.1.0
+   Compiling same-file v1.0.6
+   Compiling iana-time-zone v0.1.65
+   Compiling cast v0.3.0
+   Compiling anes v0.1.6
+   Compiling cc v1.2.65
+   Compiling walkdir v2.5.0
+   Compiling hashbrown v0.15.5
+   Compiling oorandom v11.1.5
+   Compiling clap_builder v4.6.0
+   Compiling itertools v0.10.5
+   Compiling plotters-svg v0.3.7
+   Compiling generic-array v0.14.7
+   Compiling ahash v0.8.12
+   Compiling static_assertions v1.1.0
+   Compiling futures-sink v0.3.32
+   Compiling lexical-util v1.0.7
+   Compiling semver v1.0.28
+   Compiling slab v0.4.12
+   Compiling tracing-core v0.1.36
+   Compiling futures-task v0.3.32
+   Compiling ryu v1.0.23
+   Compiling bitflags v1.3.2
+   Compiling tower-service v0.3.3
+   Compiling equivalent v1.0.2
+   Compiling hashbrown v0.17.1
+   Compiling anyhow v1.0.102
+   Compiling httparse v1.10.1
+   Compiling futures-channel v0.3.32
+   Compiling tower-layer v0.3.3
+   Compiling num-traits v0.2.19
+   Compiling rustversion v1.0.22
+   Compiling try-lock v0.2.5
+   Compiling futures-util v0.3.32
+   Compiling atomic-waker v1.1.2
+   Compiling rustc_version v0.4.1
+   Compiling rand_core v0.10.1
+   Compiling fnv v1.0.7
+   Compiling getrandom v0.4.3
+   Compiling want v0.3.1
+   Compiling indexmap v1.9.3
+   Compiling httpdate v1.0.3
+   Compiling aho-corasick v1.1.4
+   Compiling smallvec v1.15.2
+   Compiling http v1.4.2
+   Compiling sync_wrapper v1.0.2
+   Compiling mime v0.3.17
+   Compiling hashbrown v0.12.3
+   Compiling rustix v1.1.4
+   Compiling matchit v0.7.3
+   Compiling flatbuffers v24.12.23
+   Compiling lexical-parse-integer v1.0.6
+   Compiling crossbeam-epoch v0.9.18
+   Compiling lexical-write-integer v1.0.6
+   Compiling lexical-parse-float v1.0.6
+   Compiling paste v1.0.15
+   Compiling bitflags v2.13.1
+   Compiling linux-raw-sys v0.12.1
+   Compiling syn v2.0.118
+   Compiling percent-encoding v2.3.2
+   Compiling fastrand v2.5.0
+   Compiling futures-io v0.3.32
+   Compiling cpufeatures v0.3.1
+   Compiling log v0.4.33
+   Compiling chacha20 v0.10.2
+   Compiling hex v0.4.3
+   Compiling crossbeam-deque v0.8.6
+   Compiling lexical-write-float v1.0.6
+   Compiling indexmap v2.14.0
+   Compiling sqlparser v0.51.0
+   Compiling getrandom v0.2.17
+   Compiling is-terminal v0.4.17
+   Compiling socket2 v0.6.4
+   Compiling mio v1.2.1
+   Compiling lexical-core v1.0.6
+   Compiling socket2 v0.5.10
+   Compiling sha2-asm v0.6.4
+   Compiling rand_core v0.6.4
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling rand v0.10.2
+   Compiling digest v0.10.7
+   Compiling http-body v1.0.1
+   Compiling http-body-util v0.1.3
+   Compiling criterion-plot v0.5.0
+   Compiling rayon v1.12.0
+   Compiling sha2 v0.10.9
+   Compiling num-integer v0.1.46
+   Compiling num-complex v0.4.6
+   Compiling chrono v0.4.39
+   Compiling plotters v0.3.7
+   Compiling atoi v2.0.0
+   Compiling regex-automata v0.4.14
+   Compiling clap v4.6.1
+   Compiling num-bigint v0.4.6
+   Compiling num-iter v0.1.45
+   Compiling tower v0.5.3
+   Compiling futures v0.3.32
+   Compiling tempfile v3.27.0
+   Compiling num-rational v0.4.2
+   Compiling num v0.4.3
+   Compiling serde_derive v1.0.228
+   Compiling zerocopy-derive v0.8.52
+   Compiling tokio-macros v2.7.0
+   Compiling tracing-attributes v0.1.31
+   Compiling async-trait v0.1.89
+   Compiling pin-project-internal v1.1.13
+   Compiling prost-derive v0.13.5
+   Compiling async-stream-impl v0.3.6
+   Compiling async-stream v0.3.6
+   Compiling regex v1.12.4
+   Compiling tokio v1.52.3
+   Compiling axum-core v0.4.5
+   Compiling pin-project v1.1.13
+   Compiling tracing v0.1.44
+   Compiling prost v0.13.5
+   Compiling prost-types v0.13.5
+   Compiling arrow-schema v53.4.1
+   Compiling tinytemplate v1.2.1
+   Compiling axum v0.7.9
+   Compiling foca v2.0.0
+   Compiling ehdb-slm-context v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-slm-context)
+   Compiling ehdb-core v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-core)
+   Compiling ehdb-storage v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-storage)
+   Compiling ehdb-stream v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-stream)
+   Compiling ehdb-retrieval v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-retrieval)
+   Compiling ehdb-system v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-system)
+   Compiling ehdb-catalog v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-catalog)
+   Compiling half v2.7.1
+   Compiling ppv-lite86 v0.2.21
+   Compiling ehdb-transaction v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-transaction)
+   Compiling tokio-util v0.7.18
+   Compiling tokio-stream v0.1.18
+   Compiling rand_chacha v0.3.1
+   Compiling arrow-buffer v53.4.1
+   Compiling ciborium-ll v0.2.2
+   Compiling rand v0.8.6
+   Compiling ciborium v0.2.2
+   Compiling h2 v0.4.15
+   Compiling arrow-data v53.4.1
+   Compiling criterion v0.5.1
+   Compiling twox-hash v1.6.3
+   Compiling tower v0.4.13
+   Compiling ehdb-l0 v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-l0)
+   Compiling arrow-array v53.4.1
+   Compiling hyper v1.10.1
+   Compiling arrow-select v53.4.1
+   Compiling arrow-arith v53.4.1
+   Compiling arrow-row v53.4.1
+   Compiling ehdb-feed v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-feed)
+   Compiling hyper-util v0.1.20
+   Compiling arrow-cast v53.4.1
+   Compiling arrow-ord v53.4.1
+   Compiling arrow-string v53.4.1
+   Compiling hyper-timeout v0.5.2
+   Compiling tonic v0.12.3
+   Compiling arrow-ipc v53.4.1
+   Compiling ehdb-reference v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-reference)
+   Compiling arrow-flight v53.4.1
+   Compiling ehdb-gossip v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-gossip)
+   Compiling ehdb-service v0.1.0 ([home]/bench-scratch/2026-12-04/ehdb/crates/ehdb-service)
+    Finished `bench` profile [optimized] target(s) in 24.20s
+  Executable benches src/lib.rs (target/release/deps/ehdb_catalog-f10dae5083471fb3)
+  Executable benches/snapshots.rs (target/release/deps/snapshots-50dfdc6bee5edf9f)
+  Executable benches src/lib.rs (target/release/deps/ehdb_core-cf9f47ae920e9127)
+  Executable benches src/lib.rs (target/release/deps/ehdb_feed-6e020973290a68a1)
+  Executable benches/drain.rs (target/release/deps/drain-a57c4250c477774a)
+  Executable benches src/lib.rs (target/release/deps/ehdb_gossip-b809deb1dfca5382)
+  Executable benches src/lib.rs (target/release/deps/ehdb_l0-48fe1159c59fa6b2)
+  Executable benches/l0_engine.rs (target/release/deps/l0_engine-53244d3b698e2694)
+  Executable benches/vector_query.rs (target/release/deps/vector_query-a33098715dde1bb0)
+  Executable benches src/lib.rs (target/release/deps/ehdb_reference-4bdae10b7a67030a)
+  Executable benches src/bin/ehdb-local-reference.rs (target/release/deps/ehdb_local_reference-11c7039a0b3dbe95)
+  Executable benches/engine_micro.rs (target/release/deps/engine_micro-41615be49e474b60)
+  Executable benches/local_runtime.rs (target/release/deps/local_runtime-ac7dcb31cad266e8)
+  Executable benches src/lib.rs (target/release/deps/ehdb_retrieval-77a740d2e46f2262)
+  Executable benches src/lib.rs (target/release/deps/ehdb_service-06c1a4c2eff2b50d)
+  Executable benches/local_scan_service.rs (target/release/deps/local_scan_service-798f39fa7c8a167a)
+  Executable benches src/lib.rs (target/release/deps/ehdb_slm_context-61d76c416bf69ac6)
+  Executable benches src/lib.rs (target/release/deps/ehdb_storage-5e0de140e632ce73)
+  Executable benches/local_store.rs (target/release/deps/local_store-722ba4729ca590ce)
+  Executable benches src/lib.rs (target/release/deps/ehdb_stream-6a905cd8c823f623)
+  Executable benches src/lib.rs (target/release/deps/ehdb_system-b86586f641055f70)
+  Executable benches src/lib.rs (target/release/deps/ehdb_transaction-6d1d0c83fbc56d4e)
+  Executable benches/reference_models.rs (target/release/deps/reference_models-a80047065f2c19c9)

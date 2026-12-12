@@ -95,7 +95,20 @@ JSON_REQUIRED = [
 
 MACHINE_REQUIRED = ["name", "arch", "cpu", "cores", "ram_gb"]
 ARCHS = ["amd64", "arm64"]
-UNITS = ["s", "ms", "bytes", "eps", "qps"]
+UNITS = [
+    "s",
+    "ms",
+    "us",
+    "ns",
+    "bytes",
+    "eps",
+    "qps",
+    "Kelem/s",
+    "Melem/s",
+    "MiB/s",
+    "count",
+    "B/element",
+]
 CLASSES = {"runtime", "infra", "docs"}
 CATEGORIES = {
     "build",
@@ -109,6 +122,7 @@ CATEGORIES = {
     "storage",
     "lifecycle",
     "scale",
+    "bench",
 }
 
 EXPECTED_VERSION_PATTERN = (
@@ -120,6 +134,8 @@ EXPECTED_MACHINE_PATTERN = r"^[a-z0-9][a-z0-9._-]{0,63}$"
 # Longest suffix first so `_ms` wins over a trailing `s`.
 SUFFIX_UNITS = (
     ("_ms", "ms"),
+    ("_us", "us"),
+    ("_ns", "ns"),
     ("_bytes", "bytes"),
     ("_eps", "eps"),
     ("_qps", "qps"),
@@ -469,7 +485,18 @@ def check_privacy(label: str, row: dict[str, str], report: Report) -> None:
     for column, value in row.items():
         if SECRET_RE.search(value):
             report.error(f"{label}: {column} looks like a secret")
-        if IPV4_RE.search(value) or IPV6_RE.search(value) or MAC_RE.search(value):
+        def ipv6_hit(text: str) -> bool:
+            for match in IPV6_RE.finditer(text):
+                found = match.group()
+                # `drain::feed` contains a bare `::`. Clock times are `10:55:35`.
+                if not re.search(r"[0-9A-Fa-f]", found):
+                    continue
+                if re.fullmatch(r"\d{1,2}:\d{2}:\d{2}", found):
+                    continue
+                return True
+            return False
+
+        if IPV4_RE.search(value) or MAC_RE.search(value) or ipv6_hit(value):
             report.error(f"{label}: {column} contains a network address")
 
 
